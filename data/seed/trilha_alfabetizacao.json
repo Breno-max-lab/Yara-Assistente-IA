@@ -1,0 +1,112 @@
+[
+  {
+    "emoji": "🦜",
+    "foco": "A",
+    "palavra_alvo": "ARARA",
+    "aceitas": [
+      "arara",
+      "acai",
+      "açaí",
+      "agua",
+      "água",
+      "abelha",
+      "amor",
+      "aviao",
+      "avião",
+      "ara"
+    ],
+    "fala_inicial": "Oi, que alegria ter você na minha escolinha! Eu sou a professora Yara. Olha o passarinho colorido e a letra A na tela: é o A de Arara! Toca no botão verde do microfone e fala bem bonito: Arara!"
+  },
+  {
+    "emoji": "⭐",
+    "foco": "E",
+    "palavra_alvo": "ESTRELA",
+    "aceitas": [
+      "estrela",
+      "escola",
+      "elefante",
+      "escada",
+      "espelho"
+    ],
+    "fala_inicial": "Agora olha essa figura brilhando junto com a letra E: é o E de Estrela! Toca no microfone e fala comigo bem forte: Estrela!"
+  },
+  {
+    "emoji": "🏝️",
+    "foco": "I",
+    "palavra_alvo": "ILHA",
+    "aceitas": [
+      "ilha",
+      "igarape",
+      "igarapé",
+      "indio",
+      "índio",
+      "igreja"
+    ],
+    "fala_inicial": "Olha só a letra I fininha igual um lápis, junto com a Ilha no meio do rio! Toca no microfone e fala comigo: Ilha!"
+  },
+  {
+    "emoji": "🐆",
+    "foco": "O",
+    "palavra_alvo": "ONÇA",
+    "aceitas": [
+      "onca",
+      "onça",
+      "ovo",
+      "onda",
+      "olho",
+      "orelha"
+    ],
+    "fala_inicial": "Essa letra redondinha igual uma bola é a letra O, de Onça pintada! Toca no microfone e fala comigo: Onça!"
+  },
+  {
+    "emoji": "🍇",
+    "foco": "U",
+    "palavra_alvo": "UVA",
+    "aceitas": [
+      "uva",
+      "urubu",
+      "urso",
+      "unha"
+    ],
+    "fala_inicial": "Chegamos na última vogal, a letra U, de Uva e Urubu! Faz biquinho e fala no microfone: Uva!"
+  },
+  {
+    "emoji": "🍌",
+    "foco": "BA",
+    "palavra_alvo": "BANANA",
+    "aceitas": [
+      "banana",
+      "barco",
+      "baleia",
+      "batata",
+      "bacia"
+    ],
+    "fala_inicial": "Você já conhece todas as vogais! Agora quando o B dá a mão para o A, faz BA, de Banana! Toca no microfone e fala comigo: Banana!"
+  },
+  {
+    "emoji": "🐬",
+    "foco": "BO",
+    "palavra_alvo": "BOTO",
+    "aceitas": [
+      "boto",
+      "bola",
+      "bolo",
+      "boca",
+      "botina"
+    ],
+    "fala_inicial": "E quando o B dá a mão para o O, faz BO, de Boto cor-de-rosa! Fala no microfone para a professora ouvir: Boto!"
+  },
+  {
+    "emoji": "🛶",
+    "foco": "CA",
+    "palavra_alvo": "CANOA",
+    "aceitas": [
+      "canoa",
+      "casa",
+      "cachorro",
+      "cavalo",
+      "camisa"
+    ],
+    "fala_inicial": "Para fechar com chave de ouro, o C com o A faz CA, de Canoa! Toca no microfone e fala bem alegre: Canoa!"
+  }
+]

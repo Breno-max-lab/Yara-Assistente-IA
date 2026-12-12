@@ -1,2 +1,14 @@
-
+# Segredos
 .env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Dados locais (modo sem Supabase)
+data/local/

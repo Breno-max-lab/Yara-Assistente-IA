@@ -1,7 +1,9 @@
 [server]
 headless = true
-enableCORS = false
-enableXsrfProtection = false
+maxUploadSize = 20
+
+[browser]
+gatherUsageStats = false
 
 [theme]
 base = "dark"
@@ -9,3 +11,6 @@ primaryColor = "#10B981"
 backgroundColor = "#0D0F11"
 secondaryBackgroundColor = "#131517"
 textColor = "#E3E5E8"
+
+[client]
+toolbarMode = "minimal"
