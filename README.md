@@ -37,7 +37,7 @@ Python · Streamlit · Groq API (Llama 3) · Whisper · edge-tts · pypdf · pyt
 ## Como rodar localmente
 
 ```bash
-git clone https://github.com/Breno-max-lab/Yara-Assistente-IA.git
+git clone https://github.com/erik-breno/Yara-Assistente-IA.git
 cd Yara-Assistente-IA
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
