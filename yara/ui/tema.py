@@ -110,6 +110,8 @@ div[data-testid="stChatMessage"]:has(div[data-testid="stChatMessageAvatarUser"])
     margin-left: auto !important; width: fit-content !important; max-width: 78% !important;
 }
 div[data-testid="stChatMessage"]:has(div[data-testid="stChatMessageAvatarUser"]) p { margin: 0 !important; color: #F8FAFC !important; }
+/* O Streamlit usa margem negativa aqui, o que cortava o balão */
+div[data-testid="stChatMessage"]:has(div[data-testid="stChatMessageAvatarUser"]) div[data-testid="stMarkdownContainer"] { margin-bottom: 0 !important; }
 
 /* Barra de entrada */
 div[data-testid="stBottom"], div[data-testid="stBottom"] > div { background-color: #0D0F11 !important; }

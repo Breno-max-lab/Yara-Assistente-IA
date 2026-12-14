@@ -1,0 +1,7 @@
+{
+  "Norte": {"Acre": "Rio Branco", "Amapá": "Macapá", "Amazonas": "Manaus", "Pará": "Belém", "Rondônia": "Porto Velho", "Roraima": "Boa Vista", "Tocantins": "Palmas"},
+  "Nordeste": {"Alagoas": "Maceió", "Bahia": "Salvador", "Ceará": "Fortaleza", "Maranhão": "São Luís", "Paraíba": "João Pessoa", "Pernambuco": "Recife", "Piauí": "Teresina", "Rio Grande do Norte": "Natal", "Sergipe": "Aracaju"},
+  "Centro-Oeste": {"Distrito Federal": "Brasília", "Goiás": "Goiânia", "Mato Grosso": "Cuiabá", "Mato Grosso do Sul": "Campo Grande"},
+  "Sudeste": {"Espírito Santo": "Vitória", "Minas Gerais": "Belo Horizonte", "Rio de Janeiro": "Rio de Janeiro", "São Paulo": "São Paulo"},
+  "Sul": {"Paraná": "Curitiba", "Rio Grande do Sul": "Porto Alegre", "Santa Catarina": "Florianópolis"}
+}

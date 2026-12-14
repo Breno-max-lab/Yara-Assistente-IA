@@ -22,7 +22,10 @@ class SpeechService:
     def disponivel(self) -> bool:
         return self._client is not None
 
-    def transcrever(self, audio: bytes, nome_arquivo: str = "audio.wav", dica: str = "") -> str:
+    def transcrever(
+        self, audio: bytes, nome_arquivo: str = "audio.wav", dica: str = "", palavras: tuple[str, ...] = ()
+    ) -> str:
+        """``palavras`` (vocabulário esperado) só é usado no modo offline; o Whisper não precisa."""
         if not self._client:
             raise TranscricaoError("A transcrição de voz precisa da chave GROQ_API_KEY.")
         if not audio:

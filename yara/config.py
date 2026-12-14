@@ -21,6 +21,13 @@ DATA_DIR = ROOT_DIR / "data"
 SEED_DIR = DATA_DIR / "seed"
 ASSETS_DIR = ROOT_DIR / "assets"
 
+# Modelos offline ficam fora do projeto (são grandes e não vão para o GitHub)
+MODELOS_DIR = Path.home() / ".yara" / "modelos"
+WHISPER_PADRAO = "faster-whisper-base"
+VOSK_PADRAO = "vosk-model-small-pt-0.3"
+PIPER_PADRAO = "pt_BR-faber-medium.onnx"
+LLM_OFFLINE_PADRAO = "qwen2.5:1.5b"
+
 MODULOS_VIDEO = ("saude", "ambiental", "cultura")
 
 
@@ -55,6 +62,12 @@ class Settings:
     embedding_model: str = "gemini-embedding-001"
     embedding_dim: int = 768
 
+    offline: bool = False  # YARA_MODO=offline: tudo roda no aparelho, sem internet
+    ollama_url: str = "http://localhost:11434"
+    whisper_dir: Path = field(default=MODELOS_DIR / WHISPER_PADRAO)
+    vosk_dir: Path = field(default=MODELOS_DIR / VOSK_PADRAO)
+    videos_dir: Path = field(default=Path.home() / ".yara" / "videos")
+
     professor_senha_hash: str = ""  # login no modo local (sem Supabase)
     local_data_dir: Path = field(default=DATA_DIR / "local")
 
@@ -70,6 +83,19 @@ class Settings:
 @lru_cache(maxsize=1)
 def get_settings() -> Settings:
     pasta_local = _ler_segredo("YARA_DATA_DIR")
+    if _ler_segredo("YARA_MODO").lower() == "offline":
+        # As chaves da nuvem são ignoradas de propósito: nada pode sair do aparelho.
+        modelos = Path(_ler_segredo("YARA_MODELOS_DIR") or MODELOS_DIR)
+        return Settings(
+            offline=True,
+            llm_model=_ler_segredo("LLM_MODEL_OFFLINE", LLM_OFFLINE_PADRAO),
+            ollama_url=_ler_segredo("OLLAMA_URL", "http://localhost:11434"),
+            whisper_dir=modelos / _ler_segredo("STT_MODEL_OFFLINE", WHISPER_PADRAO),
+            vosk_dir=modelos / VOSK_PADRAO,
+            tts_voice=str(modelos / PIPER_PADRAO),
+            professor_senha_hash=_ler_segredo("PROFESSOR_SENHA_HASH"),
+            local_data_dir=Path(pasta_local) if pasta_local else DATA_DIR / "local",
+        )
     return Settings(
         groq_api_key=_ler_segredo("GROQ_API_KEY"),
         llm_model=_ler_segredo("LLM_MODEL"),

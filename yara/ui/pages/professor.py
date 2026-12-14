@@ -89,6 +89,8 @@ def _gerar(titulo: str, categoria: str, prompt: str, mensagem_espera: str) -> No
     except LLMError as erro:
         st.error(str(erro))
         return
+    if ctx.settings().offline:
+        conteudo += "\n\n---\n⚠️ Escrito pela IA do aparelho, sem internet. Ela erra mais: confira tudo antes de usar, principalmente em saúde."
     _registrar_material(titulo, categoria, conteudo)
 
 
@@ -244,6 +246,8 @@ def _aba_videos() -> None:
         with st.form(f"form_busca_{modulo}"):
             termo = st.text_input("Assunto", placeholder="Ex.: lenda da mandioca, higiene das mãos...")
             buscar = st.form_submit_button("Buscar e adicionar como pendente")
+        if ctx.settings().offline:
+            st.info("A busca no YouTube precisa de internet.", icon="📴")
         if buscar and termo.strip():
             with st.spinner("Buscando no YouTube e preparando a ficha..."):
                 achados = servico_videos.buscar_youtube(f"animação educativa {termo.strip()}", limite=1)

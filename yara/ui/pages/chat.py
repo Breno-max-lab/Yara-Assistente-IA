@@ -6,9 +6,12 @@ import uuid
 
 import streamlit as st
 
+from yara.offline.respostas import AVISO_SEM_APOIO, decidir
+from yara.prompts import INSTRUCAO_CONTEXTO_OFFLINE
 from yara.services.llm import LLMError
 from yara.services.rag import fontes_unicas, montar_contexto
 from yara.services.speech import TranscricaoError
+from yara.services.tts import formato_audio
 from yara.storage.models import Feedback
 from yara.ui import contexto as ctx
 from yara.ui.componentes import botao_audio, botao_copiar
@@ -53,7 +56,7 @@ def _barra_acoes(indice: int, msg: dict) -> None:
     col_ouvir, col_fb, col_copiar = st.columns([1.3, 1.1, 3], vertical_alignment="center")
     with col_ouvir:
         if msg.get("audio"):
-            st.audio(msg["audio"], format="audio/mp3", autoplay=msg.pop("tocar", False))
+            st.audio(msg["audio"], format=formato_audio(msg["audio"]), autoplay=msg.pop("tocar", False))
         elif st.button("🔊 Ouvir", key=f"ouvir_{st.session_state.conversa_id}_{indice}"):
             with st.spinner("Preparando a voz..."):
                 msg["audio"] = ctx.audio_fala(msg["content"])
@@ -97,14 +100,34 @@ def _responder(pergunta: str) -> None:
 
     with st.chat_message("assistant"):
         resultados = []
+        extras = {}
+        pronta = ""
+        offline = ctx.settings().offline
+        if offline:
+            anterior = mensagens[-2] if len(mensagens) > 1 else {}
+            texto_saude = anterior["content"] if anterior.get("saude") else ""
+            decisao = decidir(pergunta, ctx.indice_documentos(), anterior=texto_saude)
+            pronta, resultados = decisao.texto, list(decisao.resultados)
+            extras = {"saude": decisao.saude}
+            if resultados:
+                extras["originais"] = [r.trecho.texto for r in resultados]
+            if decisao.fontes:
+                extras["fontes"] = list(decisao.fontes)
+        else:
+            try:
+                resultados = ctx.indice_documentos().buscar(pergunta)
+            except Exception:
+                pass  # sem documentos ou erro no índice: responde sem contexto extra
         try:
-            resultados = ctx.indice_documentos().buscar(pergunta)
-        except Exception:
-            pass  # sem documentos ou erro no índice: responde sem contexto extra
-        try:
-            resposta = st.write_stream(
-                ctx.llm().gerar_stream(mensagens, modo="geral", contexto_extra=montar_contexto(resultados))
-            )
+            if pronta:
+                st.markdown(pronta)
+                resposta = pronta
+            else:
+                if offline:
+                    modo, apoio = "offline", montar_contexto(resultados, INSTRUCAO_CONTEXTO_OFFLINE)
+                else:
+                    modo, apoio = "geral", montar_contexto(resultados)
+                resposta = st.write_stream(ctx.llm().gerar_stream(mensagens, modo=modo, contexto_extra=apoio))
         except LLMError as erro:
             mensagens.pop()  # a pergunta pode ser enviada de novo
             st.error(str(erro))
@@ -115,7 +138,9 @@ def _responder(pergunta: str) -> None:
         st.warning("A Yara não conseguiu responder agora. Tente perguntar de outro jeito.")
         return
 
-    nova = {"role": "assistant", "content": resposta.strip(), "fontes": fontes_unicas(resultados)}
+    if offline and not pronta and not resultados:
+        resposta = f"{resposta.strip()}\n\n{AVISO_SEM_APOIO}"
+    nova = {"role": "assistant", "content": resposta.strip(), "fontes": fontes_unicas(resultados), **extras}
     if st.session_state.get("falar_auto"):
         nova["audio"] = ctx.audio_fala(nova["content"])
         nova["tocar"] = bool(nova["audio"])
@@ -147,6 +172,10 @@ def render() -> None:
             if msg["role"] == "assistant":
                 if msg.get("fontes"):
                     st.caption("📚 Fontes: " + " · ".join(msg["fontes"]))
+                if msg.get("originais"):
+                    with st.expander("📖 Ver o texto original (a IA do aparelho pode errar ao resumir)"):
+                        for texto in msg["originais"]:
+                            st.markdown(texto)
                 _barra_acoes(indice, msg)
 
     bloqueado = st.session_state.perguntas_feitas >= LIMITE_PERGUNTAS_SESSAO

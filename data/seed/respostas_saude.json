@@ -1,0 +1,76 @@
+{
+  "aviso": "Textos resumidos das páginas oficiais indicadas em 'url', consultadas em 2026-12-13. Antes do uso nas comunidades, precisam ser revisados por um profissional de saúde.",
+  "revisado_por_profissional": false,
+  "respostas": [
+    {
+      "id": "crise_emocional",
+      "gatilhos": [["suicid*"], ["me", "matar"], ["tirar", "minha", "vida"], ["nao", "quero", "viver"], ["quero", "morrer"]],
+      "texto": "Sinto muito que você esteja passando por isso. Você não precisa enfrentar isso sem ajuda.\n\n**Agora, fique perto de alguém de confiança** e conte o que está sentindo.\n\nSe houver sinal de telefone, ligue para o CVV: **188**. É de graça e atende a qualquer hora. Se houver perigo imediato, ligue para o SAMU: **192**, ou vá ao posto de saúde.",
+      "fonte": "CVV 188 e SAMU 192",
+      "url": "https://cvv.org.br"
+    },
+    {
+      "id": "picada_cobra",
+      "gatilhos": [["cobra*", "pic*"], ["cobra*", "mord*"], ["jararaca*"], ["surucucu*"], ["cascavel"], ["serpente*", "pic*"], ["ofidico*"]],
+      "texto": "**Picada de cobra é emergência. Leve a pessoa ao hospital ou posto de referência o mais rápido possível.** O soro é de graça no SUS.\n\nNo caminho:\n- Afaste a pessoa da cobra e mantenha a calma.\n- Tire sapato, anel, pulseira e tudo que possa apertar.\n- Lave o local com água e sabão, se puder.\n- Dê água para beber e mantenha a parte picada mais alta que o corpo.\n- Se der, tire uma foto da cobra. Não tente pegar o animal.\n\n**Não faça:**\n- Não amarre nem faça torniquete.\n- Não corte, não fure e não chupe o veneno.\n- Não passe ervas, borra de café, querosene nem garrafada.",
+      "fonte": "Ministério da Saúde: Acidentes ofídicos",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-ofidicos/faq/faq"
+    },
+    {
+      "id": "arraia",
+      "gatilhos": [["arraia*"], ["raia", "ferr*"]],
+      "texto": "**Ferrada de arraia: procure atendimento médico o mais rápido possível.**\n\nEnquanto isso:\n- Tire a pessoa da água.\n- Lave bem o ferimento com água e sabão.\n- Coloque água morna no local. Teste antes, para não queimar.\n\n**Não faça** torniquete e não passe fumo, café nem açúcar.\n\nNo posto, pergunte também sobre a vacina contra o tétano.\n\n**Para evitar:** entre no rio arrastando os pés na areia e evite água muito barrenta.",
+      "fonte": "Hospital de Doenças Tropicais da UFNT (HU Brasil)",
+      "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-norte/hdt-ufnt/comunicacao/noticias/medico-do-hdt-ufnt-alerta-para-aumento-de-acidentes-com-arraias-durante-periodo-de-estiagem"
+    },
+    {
+      "id": "escorpiao",
+      "gatilhos": [["escorpi*"], ["lacrau*"]],
+      "texto": "**Picada de escorpião: vá ao hospital ou posto de saúde imediatamente, principalmente se for criança.** As crianças correm mais risco de caso grave.\n\nSe houver sinal de telefone, ligue para o SAMU: **192**, ou para os Bombeiros: **193**.\n\n**Sinais de perigo:** suor, agitação, tremores e vômito.\n\n**Para evitar:** sacuda roupas e sapatos antes de usar, afaste camas e berços da parede e não ponha a mão em buracos nem debaixo de pedras e troncos.",
+      "fonte": "Ministério da Saúde: Acidentes por escorpiões",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-por-escorpioes"
+    },
+    {
+      "id": "queimadura",
+      "gatilhos": [["queimadura*"], ["queimei"], ["queimou", "mao"], ["queimou", "braco"], ["queimou", "perna"], ["se", "queimou"]],
+      "texto": "**Queimadura:**\n- Esfrie logo o local com água corrente em temperatura ambiente.\n- Cubra com um pano limpo.\n- Depois, procure o atendimento de saúde.\n\n**Não faça:**\n- Não use gelo nem água gelada.\n- Não passe manteiga, borra de café, clara de ovo nem outro produto.\n- Não estoure as bolhas.\n\n**Se for grande, por fogo ou por choque elétrico, é grave:** vá agora ao hospital ou ligue para o SAMU: **192**.",
+      "fonte": "Governo Federal: Como agir em caso de queimaduras",
+      "url": "https://www.gov.br/pt-br/noticias/saude-e-vigilancia-sanitaria/2021/09/saiba-como-agir-em-caso-de-queimaduras-leves-ou-graves"
+    },
+    {
+      "id": "diarreia",
+      "gatilhos": [["diarre*"], ["desidrat*"], ["soro", "caseiro"], ["caganeira*"]],
+      "texto": "**Diarreia: o maior perigo é perder água do corpo.**\n- Beba mais água e líquidos.\n- Tome o soro de reidratação oral depois de cada vez que evacuar. Peça os envelopes no posto de saúde.\n- Continue comendo normalmente. O bebê deve continuar mamando.\n\n**Criança ou idoso com diarreia deve ir ao serviço de saúde com urgência.**\n\n**Qualquer pessoa deve ir logo se tiver:** piora da diarreia, vômitos repetidos, muita sede, sangue nas fezes, pouca urina, se não quiser comer ou se não melhorar em 2 dias.\n\nNão tome antibiótico por conta própria.",
+      "fonte": "Ministério da Saúde: Doenças diarreicas agudas",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dda"
+    },
+    {
+      "id": "malaria",
+      "gatilhos": [["malaria*"], ["paludismo"], ["maleita"]],
+      "texto": "**Malária tem cura, e o tratamento é de graça no SUS.**\n\n**Sinais mais comuns:** febre, calafrios, tremores, suor e dor de cabeça. Antes disso, pode haver enjoo, vômito, cansaço e falta de apetite.\n\n**Com esses sinais, procure o posto e peça o exame de malária.** Grávidas, crianças e quem pega pela primeira vez correm mais risco.\n\n**Vá imediatamente ao hospital** se houver convulsão, confusão, falta de ar, sangramento ou muita fraqueza.\n\n**Para evitar:** use mosquiteiro, roupas compridas, telas e repelente.",
+      "fonte": "Ministério da Saúde: Malária",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/malaria"
+    },
+    {
+      "id": "dengue",
+      "gatilhos": [["dengue*"]],
+      "texto": "**Sinais de dengue:** febre alta de repente, com dor de cabeça, dor atrás dos olhos, dor no corpo ou nas juntas e muita fraqueza. **Com esses sinais, procure logo o posto de saúde.**\n\n**Vá imediatamente à urgência se tiver:** dor forte na barriga, vômitos seguidos, tontura ou desmaio, falta de ar, sangramento ou muito cansaço e irritação. Esses sinais podem aparecer quando a febre baixa.\n\nDescanse, beba bastante líquido e **não tome remédio por conta própria**.\n\n**Para evitar:** acabe com a água parada, tampe bem a caixa-d'água e use telas e repelente.",
+      "fonte": "Ministério da Saúde: Dengue",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dengue"
+    },
+    {
+      "id": "agua",
+      "gatilhos": [["agua", "trat*"], ["agua", "beb*"], ["agua", "purific*"], ["agua", "limp*"], ["agua", "ferv*"], ["agua", "filtr*"], ["agua", "potavel"], ["hipoclorito"], ["agua", "contaminada"]],
+      "texto": "**Para deixar a água boa para beber:**\n\n1. Filtre ou coe com filtro, coador de papel ou pano limpo.\n2. Para cada **1 litro** de água, pingue **2 gotas de hipoclorito de sódio a 2,5%**.\n3. Misture bem e **espere 30 minutos** antes de beber.\n4. Guarde em vasilha limpa e com tampa, e use em até 24 horas.\n\n**Não tem hipoclorito?** Filtre e ferva por **5 minutos**, contados depois que começar a ferver. Espere esfriar.\n\nPergunte pelo hipoclorito no posto de saúde.",
+      "fonte": "Ministério da Saúde: Cuidados com a água",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/e/enchentes/cuidados-com-a-agua"
+    },
+    {
+      "id": "febre",
+      "gatilhos": [["febre*"], ["febril"]],
+      "texto": "**Febre na nossa região pode ser malária ou dengue. Procure o posto de saúde e peça para fazer o exame.**\n\nEu não posso dizer qual remédio tomar. Não tome remédio por conta própria.\n\n**Vá imediatamente à urgência se tiver:** falta de ar, sangramento, convulsão, confusão, desmaio, vômitos seguidos ou dor forte na barriga.\n\nEnquanto isso, descanse e beba bastante líquido.",
+      "fonte": "Ministério da Saúde: Malária e Dengue",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/malaria"
+    }
+  ]
+}

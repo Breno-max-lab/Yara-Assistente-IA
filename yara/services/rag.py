@@ -191,11 +191,11 @@ class IndiceBusca:
         return [Resultado(self.trechos[i], nota) for i, nota in melhores]
 
 
-def montar_contexto(resultados: list[Resultado]) -> str:
+def montar_contexto(resultados: list[Resultado], instrucao: str = INSTRUCAO_CONTEXTO_DOCUMENTOS) -> str:
     if not resultados:
         return ""
     blocos = [f"[{r.trecho.fonte}]\n{r.trecho.texto}" for r in resultados]
-    return INSTRUCAO_CONTEXTO_DOCUMENTOS + "\n\n" + "\n---\n".join(blocos)
+    return instrucao + "\n\n" + "\n---\n".join(blocos)
 
 
 def fontes_unicas(resultados: list[Resultado]) -> list[str]:
