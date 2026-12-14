@@ -67,8 +67,13 @@ section[data-testid="stSidebar"] > div:first-child { padding-top: 0.75rem !impor
 .yara-selo { font-size: 0.7rem; color: #8E9297; background: #1C1F22; padding: 2px 7px; border-radius: 6px; font-weight: 500; }
 
 section[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"] {
-    border-radius: 999px; padding: 0.35rem 0.9rem; margin-bottom: 1px;
+    border-radius: 18px; padding: 0.35rem 0.6rem; margin-bottom: 1px;
 }
+/* Nomes longos quebram a linha em vez de serem cortados */
+section[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"] :is(span, div, p) {
+    white-space: normal !important; overflow: visible !important; text-overflow: clip !important;
+}
+section[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"] p { font-size: 0.92rem; line-height: 1.3; }
 section[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"]:hover { background-color: #1E2023; }
 
 .yara-rotulo-secao { font-size: 0.76rem; font-weight: 600; color: #8E9297; padding: 1.1rem 0.9rem 0.3rem 0.9rem; }
