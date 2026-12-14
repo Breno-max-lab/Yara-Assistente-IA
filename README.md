@@ -63,10 +63,10 @@ O Supabase guarda vídeos, documentos e avaliações de forma permanente e de gr
 1. Crie um projeto em <https://supabase.com>.
 2. Abra **SQL Editor**, cole o conteúdo de [`supabase/schema.sql`](supabase/schema.sql) e clique em **Run**.
    Isso cria as tabelas e o bucket privado `documentos`.
-3. Em **Project Settings → API**, copie para o `.env`:
+3. Em **Project Settings → API Keys**, copie para o `.env`:
    - `SUPABASE_URL`: a URL do projeto;
-   - `SUPABASE_KEY`: a chave **secreta** (`service_role` / *secret key*);
-   - `SUPABASE_ANON_KEY`: a chave **pública** (`anon` / *publishable key*).
+   - `SUPABASE_KEY`: a chave **secreta** (*secret key*, começa com `sb_secret_`);
+   - `SUPABASE_ANON_KEY`: a chave **pública** (*publishable key*, começa com `sb_publishable_`).
 4. Carregue o catálogo inicial de vídeos:
 
    ```bash

@@ -73,6 +73,15 @@ alter table public.documento_trechos enable row level security;
 alter table public.feedback          enable row level security;
 alter table public.professores       enable row level security;
 
+-- Permissões explícitas ---------------------------------------------------------
+-- Desde 2026, o Supabase não libera mais tabelas novas para a API por padrão.
+-- Só o servidor (service_role / chave secreta) recebe acesso.
+grant usage on schema public to service_role;
+grant select, insert, update, delete on
+    public.videos, public.documentos, public.documento_trechos, public.feedback, public.professores
+    to service_role;
+grant usage, select on sequence public.documento_trechos_id_seq to service_role;
+
 -- Bucket privado para os arquivos originais dos documentos ----------------------
 insert into storage.buckets (id, name, public)
 values ('documentos', 'documentos', false)
