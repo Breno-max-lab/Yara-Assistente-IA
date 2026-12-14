@@ -12,3 +12,6 @@ venv/
 
 # Dados locais (modo sem Supabase)
 data/local/
+
+# Sistema
+.DS_Store

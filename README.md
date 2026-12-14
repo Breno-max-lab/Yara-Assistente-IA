@@ -3,6 +3,14 @@
 A Yara é uma assistente virtual por **voz e texto**, criada pelo **PET/UFOPA**
 para apoiar comunidades ribeirinhas, escolas e projetos de extensão da Amazônia.
 
+Projeto de pesquisa do **PET-IEG / Laboratório de Modelagem Computacional, UFOPA**.
+
+## Contexto
+
+Em muitas comunidades ribeirinhas o acesso a professores, materiais e internet é limitado. A Yara foi criada para apoiar alfabetização e aprendizagem com uma linguagem simples, acolhedora e ligada à realidade amazônica, usando voz para quem ainda não lê.
+
+## Funcionalidades
+
 | Área | Para quem | O que faz |
 |---|---|---|
 | 💬 **Conversar com a Yara** | Comunidade | Chat por texto ou voz, com respostas em áudio (voz neural Francisca) e baseadas nas cartilhas do projeto, citando a fonte. |
@@ -17,7 +25,7 @@ para apoiar comunidades ribeirinhas, escolas e projetos de extensão da Amazôni
 Requisitos: **Python 3.11+**.
 
 ```bash
-git clone https://github.com/breno-max-lab/Yara-Assistente-IA.git
+git clone https://github.com/erik-breno/Yara-Assistente-IA.git
 ```
 
 ```bash
@@ -162,3 +170,18 @@ tests/                     # testes automatizados
 ```
 
 Para mudar a trilha de alfabetização, edite `data/seed/trilha_alfabetizacao.json`.
+
+---
+
+## 🗺️ Roadmap
+
+- [ ] Modo 100% offline com modelo local (Ollama) para comunidades sem internet
+
+## 📣 Publicações e apresentações
+
+- Jornada Acadêmica da UFOPA
+- InterPET 2026
+
+## 👤 Autor
+
+**Erik Breno** · [LinkedIn](https://www.linkedin.com/in/erik-breno) · PET-IEG / UFOPA
