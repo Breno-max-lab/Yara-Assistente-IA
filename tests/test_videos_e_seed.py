@@ -43,6 +43,13 @@ def test_catalogo_inicial_nao_tem_links_falsos():
         assert video.titulo and video.descricao and video.perguntas_rapidas
 
 
+def test_catalogo_inicial_tem_videos_em_todos_os_modulos():
+    videos = carregar_videos_iniciais()
+    ids = [youtube_id(v.video_url) for v in videos]
+    assert all(ids) and len(set(ids)) == len(ids)
+    assert {v.modulo for v in videos} == {"saude", "ambiental", "cultura"}
+
+
 def test_arquivos_seed_sao_json_valido():
     for nome in ("catalogo.json", "trilha_alfabetizacao.json"):
         assert json.loads((SEED_DIR / nome).read_text(encoding="utf-8"))

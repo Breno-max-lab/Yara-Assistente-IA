@@ -108,8 +108,8 @@ Os melhores trechos vão para a IA, e a resposta mostra as **fontes** (arquivo e
 - Os alunos só veem vídeos **publicados**.
 - Vídeos encontrados pela busca automática no YouTube entram como **pendentes**. O professor
   assiste, ajusta o resumo e as perguntas e só então publica.
-- Os conteúdos do catálogo inicial ainda **não têm link** e aparecem como "vídeo em curadoria". A equipe do PET deve
-  escolher os vídeos e colar os links na aba **🎬 Vídeos** da Área do Professor.
+- O catálogo inicial (`data/seed/catalogo.json`) traz 10 vídeos do YouTube. Para trocar, editar ou retirar um vídeo,
+  use a aba **🎬 Vídeos** da Área do Professor. Sem link, o item aparece como "vídeo em curadoria".
 
 ---
 

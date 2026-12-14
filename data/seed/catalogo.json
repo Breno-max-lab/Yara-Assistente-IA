@@ -1,67 +1,85 @@
 {
   "saude": [
     {
-      "titulo": "Tratamento Caseiro da Água com Hipoclorito de Sódio",
+      "titulo": "Água Contaminada: Como Tratar Antes de Beber",
       "categoria": "Água e Higiene",
-      "duracao": "3 min",
-      "descricao": "Aprenda o passo a passo para purificar a água do rio, poço ou chuva usando gotas de hipoclorito de sódio ou fervura, prevenindo diarreias, verminoses e hepatite A na família.",
-      "video_url": null,
+      "duracao": "4 min",
+      "descricao": "Como deixar a água do rio, do poço ou da chuva boa para beber: filtrar e ferver por 5 minutos, ou filtrar e usar hipoclorito de sódio a 2,5%, distribuído nos postos de saúde. Vídeo do canal Doutor Ajuda.",
+      "video_url": "https://www.youtube.com/watch?v=EpF-pbVruK0",
       "topicos_chave": [
-        "2 gotas por litro",
+        "2 gotas por litro (hipoclorito 2,5%)",
         "Aguardar 30 minutos",
-        "Recipiente limpo e tampado"
+        "Filtrar antes de tratar"
       ],
       "perguntas_rapidas": [
         "Quantas gotas de hipoclorito devo colocar em 1 litro de água?",
         "Quanto tempo preciso esperar antes de beber a água tratada?",
-        "Posso usar água sanitária comum se não tiver hipoclorito?"
+        "Onde consigo o hipoclorito de graça?"
       ],
       "status": "publicado"
     },
     {
-      "titulo": "Combate à Dengue, Malária e Mosquitos na Comunidade",
+      "titulo": "Malária: Sintomas e Prevenção",
       "categoria": "Prevenção de Doenças",
-      "duracao": "4 min",
-      "descricao": "Como eliminar criadouros do mosquito em baldes, calhas, cascas de coco e embarcações, além do uso correto de mosquiteiros e identificação dos primeiros sintomas de febre.",
-      "video_url": null,
+      "duracao": "3 min",
+      "descricao": "Animação em cordel da Fiocruz sobre a malária: como se pega, os sinais de alerta, como febre e calafrios, o tratamento gratuito pelo SUS e o uso de mosquiteiro, repelente e roupas longas.",
+      "video_url": "https://www.youtube.com/watch?v=42fuPtrsJWY",
       "topicos_chave": [
-        "Água parada",
-        "Uso de mosquiteiro",
-        "Procurar o agente de saúde"
+        "Usar mosquiteiro",
+        "Febre: procurar o posto",
+        "Fazer o tratamento completo"
       ],
       "perguntas_rapidas": [
-        "Quais são os primeiros sintomas de dengue e malária?",
-        "Onde os mosquitos costumam colocar ovos perto do rio?",
-        "O que devo fazer se alguém da casa tiver febre alta?"
+        "Quais são os primeiros sintomas da malária?",
+        "Como me proteger do mosquito da malária?",
+        "Por que preciso fazer o tratamento até o fim?"
       ],
       "status": "publicado"
     },
     {
-      "titulo": "Primeiros Socorros: Acidentes com Animais Peçonhentos",
+      "titulo": "Dengue: Como Evitar o Mosquito",
+      "categoria": "Prevenção de Doenças",
+      "duracao": "3 min",
+      "descricao": "Animação em cordel da Fiocruz sobre a dengue: os sintomas, os lugares onde o mosquito põe ovos e o que a família e os vizinhos podem fazer juntos para acabar com a água parada.",
+      "video_url": "https://www.youtube.com/watch?v=xK4qHGniN_8",
+      "topicos_chave": [
+        "Acabar com a água parada",
+        "Não se automedicar",
+        "Beber água e descansar"
+      ],
+      "perguntas_rapidas": [
+        "Quais são os sintomas da dengue?",
+        "Onde o mosquito da dengue põe os ovos?",
+        "Por que não devo me automedicar se estiver com suspeita de dengue?"
+      ],
+      "status": "publicado"
+    },
+    {
+      "titulo": "Picada de Cobra: O Que Fazer e o Que Não Fazer",
       "categoria": "Primeiros Socorros",
-      "duracao": "5 min",
-      "descricao": "Cuidados essenciais em caso de picada de cobra, aranha ou escorpião na mata ou na roça: o que fazer imediatamente e o que nunca aplicar no ferimento.",
-      "video_url": null,
+      "duracao": "2 min",
+      "descricao": "Um biólogo do Instituto Butantan explica o que fazer depois de uma picada de cobra, o que nunca fazer e como se proteger na roça e na mata. Em caso de picada, procure socorro médico imediatamente.",
+      "video_url": "https://www.youtube.com/watch?v=Lu53oAKhw9A",
       "topicos_chave": [
         "Lavar com água e sabão",
-        "Manter a pessoa calma",
-        "Não fazer torniquete"
+        "Não fazer torniquete",
+        "Procurar socorro imediatamente"
       ],
       "perguntas_rapidas": [
         "Por que não se deve amarrar ou cortar o local da picada?",
         "O que fazer enquanto levamos a pessoa ao posto de saúde?",
-        "Como evitar acidentes com cobras e escorpiões no quintal?"
+        "Como evitar acidentes com cobras na roça?"
       ],
       "status": "publicado"
     }
   ],
   "ambiental": [
     {
-      "titulo": "Rios Voadores: Como a Floresta Amazônica Produz Chuva",
+      "titulo": "O Que São os Rios Voadores?",
       "categoria": "Clima e Floresta",
-      "duracao": "4 min",
-      "descricao": "Descubra como as árvores da Amazônia bombeiam umidade para o ar formando rios invisíveis no céu que garantem as chuvas, os igarapés cheios e o clima equilibrado.",
-      "video_url": null,
+      "duracao": "5 min",
+      "descricao": "Descubra como a Floresta Amazônica puxa a umidade do oceano e a devolve para o ar, formando rios invisíveis no céu que levam chuva para o Brasil e os países vizinhos. Vídeo do canal Com Ciência.",
+      "video_url": "https://www.youtube.com/watch?v=L4_N29NVqM0",
       "topicos_chave": [
         "Evapotranspiração",
         "Ciclo das chuvas",
@@ -69,43 +87,43 @@
       ],
       "perguntas_rapidas": [
         "O que são os rios voadores da Amazônia?",
-        "Como o desmatamento afeta a chuva e o nível dos rios?",
-        "Qual o papel da comunidade na proteção das nascentes?"
+        "Como o desmatamento afeta as chuvas?",
+        "Quanta água uma árvore grande joga no ar por dia?"
       ],
       "status": "publicado"
     },
     {
-      "titulo": "Alternativas ao Fogo na Roça e Prevenção de Queimadas",
+      "titulo": "Agricultura sem Queimada na Amazônia",
       "categoria": "Uso Sustentável da Terra",
-      "duracao": "4 min",
-      "descricao": "Os prejuízos das queimadas para a fertilidade do solo, para a fauna e para a respiração das crianças e idosos, e técnicas simples de manejo sem fogo.",
-      "video_url": null,
+      "duracao": "8 min",
+      "descricao": "A Embrapa mostra agricultores familiares do nordeste do Pará que plantam sem usar fogo: a capoeira é triturada e vira cobertura para o solo, que guarda umidade e nutrientes.",
+      "video_url": "https://www.youtube.com/watch?v=hLY7_E7I_h4",
       "topicos_chave": [
-        "Adubação orgânica",
-        "Saúde respiratória",
-        "Proteção do solo"
+        "Cobertura morta no solo",
+        "Triturar em vez de queimar",
+        "Descanso da terra"
       ],
       "perguntas_rapidas": [
         "Por que o fogo enfraquece a terra depois de algumas colheitas?",
         "Como preparar a área de plantio sem precisar queimar?",
-        "Como proteger crianças e idosos em dias de muita fumaça?"
+        "O que é a capoeira e por que ela ajuda a terra?"
       ],
       "status": "publicado"
     },
     {
-      "titulo": "Proteção dos Rios e Igarapés contra Lixo e Óleo",
+      "titulo": "Poluição dos Rios: A História do Peixe Gigante",
       "categoria": "Saneamento e Rios",
-      "duracao": "3 min",
-      "descricao": "Como descartar corretamente pilhas, baterias, embalagens plásticas e óleo queimado de motor de rabeta para não contaminar a água e os peixes.",
-      "video_url": null,
+      "duracao": "5 min",
+      "descricao": "Animação da Articulação Semiárido em que um peixe gigante mostra a um menino pescador como o lixo, os venenos da plantação e os produtos das fábricas adoecem o rio, os peixes e as pessoas.",
+      "video_url": "https://www.youtube.com/watch?v=vFHuLrd2ft0",
       "topicos_chave": [
-        "Óleo de embarcações",
-        "Plástico nos rios",
-        "Saúde dos peixes"
+        "Não jogar lixo no rio",
+        "Venenos da lavoura",
+        "Saúde dos peixes e das pessoas"
       ],
       "perguntas_rapidas": [
-        "Por que o óleo de motor jogado no rio faz mal aos peixes?",
-        "Onde guardar pilhas e plásticos até levar para a cidade?",
+        "De onde vem a poluição dos rios?",
+        "Como o veneno da plantação chega até os peixes?",
         "Como organizar um mutirão de limpeza no igarapé?"
       ],
       "status": "publicado"
@@ -113,29 +131,29 @@
   ],
   "cultura": [
     {
-      "titulo": "A Lenda da Cobra Grande (Boiúna)",
+      "titulo": "A Lenda da Cobra Grande: Norato e Maria Caninana",
       "categoria": "Lendas Amazônicas",
-      "duracao": "4 min",
-      "descricao": "Animação folclórica sobre a misteriosa serpente encantada que habita as profundezas dos rios amazônicos e protege as águas contra quem desrespeita a natureza.",
-      "video_url": null,
+      "duracao": "3 min",
+      "descricao": "A história dos gêmeos filhos da Boiúna, a Cobra Grande: Norato, que salvava vidas no rio, e Maria Caninana, que virava embarcações. Vídeo do canal No Amazonas é Assim.",
+      "video_url": "https://www.youtube.com/watch?v=5pLOuSckBpk",
       "topicos_chave": [
         "Folclore amazônico",
         "Mistérios dos rios",
         "Tradição oral"
       ],
       "perguntas_rapidas": [
-        "Qual é a lição principal da lenda da Cobra Grande?",
-        "Em quais rios da Amazônia essa história é mais contada?",
+        "Quem foi a Cobra Norato?",
+        "Como o encanto de Norato foi quebrado?",
         "Você conhece outras lendas sobre encantados das águas?"
       ],
       "status": "publicado"
     },
     {
-      "titulo": "O Encantado Boto Cor-de-Rosa",
+      "titulo": "A Lenda do Boto-Cor-de-Rosa",
       "categoria": "Folclore Regional",
       "duracao": "3 min",
-      "descricao": "A tradicional história do boto que se transforma em rapaz elegante nas festas ribeirinhas e a importância de preservar o boto-vermelho nos rios da região.",
-      "video_url": null,
+      "descricao": "A história do boto que vira um rapaz elegante nas festas ribeirinhas, e por que esse animal precisa ser protegido. A lenda fala de sedução e gravidez: recomendado para jovens e adultos. Vídeo do canal Foca na História.",
+      "video_url": "https://www.youtube.com/watch?v=ZmTfpnymRmI",
       "topicos_chave": [
         "Festas comunitárias",
         "Encantados",
@@ -143,17 +161,17 @@
       ],
       "perguntas_rapidas": [
         "Como reconhecer o boto encantado segundo a lenda?",
-        "Por que o boto-cor-de-rosa é importante para o equilíbrio do rio?",
+        "Por que o boto-cor-de-rosa está ameaçado?",
         "Me conte outra história folclórica da Amazônia!"
       ],
       "status": "publicado"
     },
     {
-      "titulo": "O Curupira: Protetor das Matas e dos Animais",
+      "titulo": "A Lenda do Curupira: O Protetor da Floresta",
       "categoria": "Folclore e Natureza",
       "duracao": "3 min",
-      "descricao": "Com cabelos cor de fogo e pés virados para trás para despistar caçadores, o Curupira ensina o respeito aos animais e à floresta amazônica.",
-      "video_url": null,
+      "descricao": "Com cabelos vermelhos e pés virados para trás, o Curupira confunde caçadores e lenhadores e protege as árvores e os animais da floresta. Vídeo do canal No Amazonas é Assim.",
+      "video_url": "https://www.youtube.com/watch?v=yFw0ND-FtEQ",
       "topicos_chave": [
         "Guardião da floresta",
         "Pés virados para trás",
@@ -162,7 +180,7 @@
       "perguntas_rapidas": [
         "Por que o Curupira tem os pés virados para trás?",
         "Como o Curupira protege os animais da floresta?",
-        "Quais outros protetores da floresta existem no folclore?"
+        "Qual é a diferença entre o Curupira e a Caipora?"
       ],
       "status": "publicado"
     }
