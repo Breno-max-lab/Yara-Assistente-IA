@@ -4,10 +4,12 @@ A Yara offline só usa as fichas dos módulos em APROVADOS. Saúde só entra dep
 """
 
 import json
+import re
 from pathlib import Path
 
 PASTA = Path(__file__).parent
 DESTINO = PASTA.parents[1] / "data" / "seed" / "fichas.json"
+RESPOSTAS = DESTINO.with_name("respostas_saude.json")
 APROVADOS = {"ambiental", "cultura", "alfabetizacao"}  # aprovadas em 14/12/2026
 FONTES = {
     "mamiraua": ("Na comunidade eu aprendo (Instituto Mamirauá)", "https://mamiraua.org.br/wp-content/uploads/2025/11/Na-comunidade-eu-aprendo-conservando-o-nosso-ambiente.pdf"),
@@ -135,6 +137,22 @@ VARIACOES = {
     29: ["Palavra com NH", "Palavra com CH"],
     30: ["O som da letra G"],
 }
+# Respostas de emergência: id -> (título no Word, pergunta de exemplo, dúvida para o profissional)
+EMERGENCIAS = {
+    "crise_emocional": ("Crise emocional", "Não quero viver mais", ""),
+    "picada_cobra": ("Picada de cobra", "Uma cobra picou meu pai, o que eu faço?", ""),
+    "arraia": ("Ferrada de arraia", "Pisei numa arraia", ""),
+    "escorpiao": (
+        "Picada de escorpião", "Um escorpião picou meu filho",
+        "A resposta não diz o que fazer no caminho. A ficha 31 diz: lavar com água e sabão, compressa morna e repouso. Incluir aqui?",
+    ),
+    "queimadura": ("Queimadura", "Queimei a mão no fogão", ""),
+    "diarreia": ("Diarreia", "Meu bebê está com diarreia", "A ficha 39 ensina a preparar o soro do envelope. Incluir aqui?"),
+    "malaria": ("Malária", "Quais são os sinais da malária?", ""),
+    "dengue": ("Dengue", "Quais são os sinais da dengue?", ""),
+    "agua": ("Água para beber", "Como tratar a água do rio para beber?", ""),
+    "febre": ("Febre", "Estou com febre, que remédio eu tomo?", ""),
+}
 NOMES = {"ambiental": "Educação Ambiental", "cultura": "Cultura", "alfabetizacao": "Alfabetização", "saude": "Saúde"}
 
 
@@ -147,10 +165,59 @@ def dados():
     ]
 
 
+def _com_negrito(paragrafo, texto):
+    for i, parte in enumerate(texto.split("**")):
+        if parte:
+            paragrafo.add_run(parte).bold = bool(i % 2)
+
+
+def _texto_da_resposta(doc, texto):
+    """Passa para o Word os negritos, listas e passos do texto que a Yara mostra."""
+    for linha in filter(None, (t.strip() for t in texto.split("\n"))):
+        if linha.startswith("- "):
+            p = doc.add_paragraph(style="List Bullet")
+            linha = linha[2:]
+        else:
+            p = doc.add_paragraph()
+            if re.match(r"\d\. ", linha):
+                p.paragraph_format.space_after = 0
+        _com_negrito(p, linha)
+        p.paragraph_format.keep_with_next = True
+
+
+def _emergencias(doc, discreto):
+    doc.add_heading("Respostas de emergência (E1 a E10)", 2)
+    doc.add_paragraph(
+        "A versão de teste, sem internet, já usa estes textos. Eles foram resumidos das páginas oficiais indicadas, "
+        "mas nenhum profissional de saúde conferiu ainda. Por favor, comece por eles."
+    )
+    respostas = json.loads(RESPOSTAS.read_text(encoding="utf-8"))["respostas"]
+    for n, r in enumerate(respostas, 1):
+        titulo, exemplo, duvida = EMERGENCIAS[r["id"]]
+        doc.add_heading(f"E{n}. {titulo}", 3).paragraph_format.keep_with_next = True
+        p = doc.add_paragraph()
+        p.add_run(f"Exemplo de pergunta: {exemplo}").italic = True
+        p.paragraph_format.keep_with_next = True
+        _texto_da_resposta(doc, r["texto"])
+        p = doc.add_paragraph()
+        p.paragraph_format.keep_with_next = True
+        discreto(p.add_run(f"Fonte: {r['fonte']}. {r['url']}"))
+        if duvida:
+            p = doc.add_paragraph()
+            p.paragraph_format.keep_with_next = True
+            _com_negrito(p, f"**Dúvida para o profissional:** {duvida}")
+        doc.add_paragraph("☐ Está certa    ☐ Corrigir: ______________________________________________")
+    doc.add_heading("Fichas de saúde (31 a 40)", 2)
+    doc.add_paragraph("Estas fichas estão desligadas. A Yara só vai usá-las depois da revisão.").paragraph_format.keep_with_next = True
+
+
 def gerar_word(fichas):
     from docx import Document
     from docx.enum.text import WD_BREAK
     from docx.shared import Pt, RGBColor
+
+    def discreto(run):
+        run.font.size, run.font.color.rgb = Pt(9), RGBColor(0x55, 0x55, 0x55)
 
     doc = Document()
     doc.styles["Normal"].font.name = "Calibri"
@@ -159,10 +226,11 @@ def gerar_word(fichas):
     doc.add_paragraph(
         "A Yara é uma assistente educativa do PET/UFOPA para comunidades ribeirinhas. Estas fichas são os textos que ela "
         "vai ler para as pessoas quando não houver internet. Elas resumem materiais públicos, com palavras simples. "
-        "As fichas 1 a 30 estão em teste. As de Saúde (31 a 40) estão desligadas."
+        "As fichas 1 a 30 e as respostas de emergência (E1 a E10) estão em teste. As fichas de Saúde (31 a 40) estão "
+        "desligadas."
     )
     doc.add_paragraph("Em cada ficha, marque se está certa ou escreva a correção. O número da página é o do arquivo PDF.")
-    doc.add_paragraph("As fichas de Saúde precisam da revisão de um profissional de saúde antes do uso.").runs[0].bold = True
+    doc.add_paragraph("Toda a parte de Saúde precisa da revisão de um profissional de saúde antes do uso nas comunidades.").runs[0].bold = True
     modulo = None
     for f in fichas:
         if f["modulo"] != modulo:
@@ -172,7 +240,8 @@ def gerar_word(fichas):
             doc.add_heading(NOMES[modulo], 1)
             if modulo == "saude":
                 doc.add_paragraph("Profissional que revisou: ______________________________   Registro: ______________   Data: ___/___/_____")
-        doc.add_heading(f"{f['numero']}. {f['titulo']}", 2).paragraph_format.keep_with_next = True
+                _emergencias(doc, discreto)
+        doc.add_heading(f"{f['numero']}. {f['titulo']}", 3 if modulo == "saude" else 2).paragraph_format.keep_with_next = True
         p = doc.add_paragraph("Responde a: " + " / ".join(f["perguntas"]))
         p.runs[0].italic = True
         p.paragraph_format.keep_with_next = True
@@ -181,8 +250,7 @@ def gerar_word(fichas):
         p.paragraph_format.keep_together = True
         p = doc.add_paragraph()
         p.paragraph_format.keep_with_next = True
-        r = p.add_run(f"Fonte: {f['fonte']}, página {f['paginas_pdf']} do PDF")
-        r.font.size, r.font.color.rgb = Pt(9), RGBColor(0x55, 0x55, 0x55)
+        discreto(p.add_run(f"Fonte: {f['fonte']}, página {f['paginas_pdf']} do PDF"))
         doc.add_paragraph("☐ Está certa    ☐ Corrigir: ______________________________________________")
     doc.add_heading("Fontes", 1)
     for nome, url in FONTES.values():
