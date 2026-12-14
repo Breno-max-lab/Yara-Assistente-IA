@@ -31,15 +31,22 @@ Nos testes (`benchmark/`), os modelos pequenos inventaram orientações perigosa
 
 1. **Saúde com resposta pronta:** a Yara mostra o texto de `data/seed/respostas_saude.json`, sem IA.
 2. **Saúde sem resposta pronta:** mostra o trecho da cartilha ou manda procurar o posto. A IA não escreve.
-3. **Outros assuntos:** a IA responde, usando as cartilhas e as fichas dos vídeos como apoio. O texto
+3. **Fichas aprovadas:** quando a pergunta bate com uma ficha de `data/seed/fichas.json`, a Yara lê o texto dela, sem IA.
+4. **Outros assuntos:** a IA responde, usando as fichas, as cartilhas e os vídeos como apoio. O texto
    original fica disponível para conferir. Sem texto de apoio, a própria resposta avisa que pode estar errada.
 
 > ⚠️ Os textos de saúde foram resumidos de páginas oficiais, mas **ainda não foram revisados por um
 > profissional de saúde**. Isso precisa ser feito antes do uso nas comunidades.
 
+## Mudar as fichas
+
+Edite os textos em `offline/fichas/escrever.py` e rode `python offline/fichas/escrever.py`. Isso refaz o
+`fichas.json` e o Word de revisão (guarde antes uma cópia do Word, se já tiver anotações). As 10 fichas de
+saúde ficam desligadas (`"aprovado": false`) até a revisão de um profissional.
+
 ## Limites atuais
 
-- A IA pequena erra fatos: no teste, inverteu o caminho dos rios voadores e disse que o boto é peixe. As capitais do Brasil
+- A IA pequena erra fatos: no teste, inverteu o caminho dos rios voadores e disse que o boto é peixe. A ficha 14 corrige o caso do boto, e as capitais do Brasil
   são resposta fixa (`data/seed/capitais.json`).
 - O reconhecimento de voz ainda erra cerca de 1 palavra em 7 nas frases e recusa algumas palavras certas na
   alfabetização (veja `benchmark/resultados`).

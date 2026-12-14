@@ -2,12 +2,14 @@
 
 Modelos pequenos inventam orientações perigosas (veja offline/benchmark). Por isso, em
 saúde a IA não escreve: a Yara lê uma resposta pronta, com fonte oficial, ou mostra o
-trecho da cartilha. A IA só responde aos outros assuntos.
+trecho da cartilha. Nos outros assuntos, lê a ficha aprovada quando a pergunta bate com
+ela; a IA só responde ao resto.
 """
 
 from __future__ import annotations
 
 import json
+import re
 from dataclasses import dataclass
 from functools import lru_cache
 
@@ -26,7 +28,7 @@ TERMOS_SAUDE = tuple(
     dose doses febre* febril dor dores doendo doi sangr* sangue ferid* feriment* machuc* cortei cortou gravid* gestante* parto
     vomit* enjoo* diarre* tosse* tossindo tontur* tonto tonta desmai* queimadura* queimei veneno* picad* picou picar
     mordid* mordeu ferrad* ferrou ferroada* infec* inflam* inchad* inchou inchaco alergi* malaria dengue zika chikungunya
-    leptospirose hepatite verme* hospital medic* enfermeir* vacin* pressao diabet* coceira* manchas afog* engasg*
+    leptospirose hepatite verme vermes verminose* hospital medic* enfermeir* vacin* pressao diabet* coceira* manchas afog* engasg*
     intoxic* envenen* torniquete* garrote* convuls* respirar ansiedade depress* sintoma* curar cura""".split()
 )
 
@@ -45,6 +47,17 @@ INICIO_REPETICAO = (
 
 # Vai no próprio texto, e não só na tela, para também ser falado a quem não lê.
 AVISO_SEM_APOIO = "⚠️ Respondi de memória e posso ter errado. Confira com um professor."
+
+
+# Palavras de conversa, que não dizem qual é o assunto
+_CONVERSA = frozenset(
+    tokenizar(
+        """conta conte contar explica explique explicar ensina ensine ensinar fala fale falar diga diz dizer mostra
+        quero queria gostaria saber sabe lenda historia significa favor quanto quantas quantos passo chama coisa oque tanto"""
+    )
+)
+_PEDE_MODO = {"como", "ensina", "ensine", "ensinar", "passo", "jeito"}
+SEMELHANCA_FICHA = 0.5  # precisa passar disso
 
 
 @dataclass(frozen=True)
@@ -115,6 +128,72 @@ def _relevantes(pergunta: str, indice: IndiceBusca, cobertura: float, k: int = 2
     )
 
 
+@lru_cache(maxsize=1)
+def carregar_fichas() -> tuple[dict, ...]:
+    """Só as fichas aprovadas. As de saúde ficam no arquivo, desligadas, até a revisão de um profissional."""
+    fichas = json.loads((SEED_DIR / "fichas.json").read_text(encoding="utf-8"))
+    return tuple(f for f in fichas if f["aprovado"])
+
+
+def _assunto(texto: str) -> set[str]:
+    """Palavras que dizem o assunto. Guarda também letras e números ("som do G", "7 vezes 8")."""
+    curtas = re.findall(r"\b[b-df-hj-np-tv-z0-9]{1,2}\b", normalizar(texto))
+    return (set(tokenizar(texto)) - _CONVERSA) | set(curtas)
+
+
+def _pede_modo(texto: str) -> bool:
+    return bool(_PEDE_MODO & set(normalizar(texto).split()))
+
+
+@lru_cache(maxsize=1)
+def _indice_fichas() -> tuple[IndiceBusca, dict[str, tuple[dict, list[tuple[set[str], bool]]]]]:
+    trechos, dados = [], {}
+    for f in carregar_fichas():
+        id_ = f"ficha-{f['numero']}"
+        trechos.append(Trecho(id_, f"{f['fonte']}, p. {f['paginas_pdf']}", 0, f"{f['titulo']}. {f['texto']}"))
+        dados[id_] = (f, [(_assunto(p), _pede_modo(p)) for p in (f["titulo"], *f["perguntas"], *f["variacoes"])])
+    return IndiceBusca(trechos), dados
+
+
+def ficha_pronta(pergunta: str, citar_titulo: bool = False) -> tuple[str, str] | None:
+    """(texto, fonte) da ficha que responde à pergunta, ou None se nenhuma bate bem.
+
+    ``citar_titulo``: só vale se a pergunta tiver todas as palavras do título.
+    """
+    termos = _assunto(pergunta)
+    if not termos:
+        return None
+    modo = _pede_modo(pergunta)
+    indice, dados = _indice_fichas()
+    melhor, nota_melhor = None, (0.0, False)
+    for trecho in indice.trechos:
+        _, perguntas = dados[trecho.documento_id]
+        # uma palavra que a ficha não tem muda a pergunta ("o boto é perigoso?"): aí a IA responde com apoio
+        if not termos <= _assunto(trecho.texto).union(*(p for p, _ in perguntas)):
+            continue
+        if citar_titulo and not perguntas[0][0] <= termos:
+            continue
+        # no empate, "como fazer" prefere a ficha de passo a passo
+        nota = max((len(termos & p) / len(termos | p), m == modo) for p, m in perguntas)
+        if nota > nota_melhor:
+            melhor, nota_melhor = trecho, nota
+    if melhor is None or nota_melhor[0] <= SEMELHANCA_FICHA:
+        return None
+    texto = dados[melhor.documento_id][0]["texto"]
+    return re.sub(r" (?=\d\. [A-Z])", "\n", texto), melhor.fonte  # um passo por linha
+
+
+def _apoio_das_fichas(pergunta: str) -> tuple[Resultado, ...]:
+    """Ficha do mesmo assunto, para a IA não responder de memória."""
+    termos = _assunto(pergunta)
+    indice, dados = _indice_fichas()
+    for r in indice.buscar(pergunta, k=5):
+        comuns = termos & _assunto(r.trecho.texto)
+        if termos and len(comuns) / len(termos) >= COBERTURA_MINIMA and any(termos & p for p, _ in dados[r.trecho.documento_id][1]):
+            return (r,)
+    return ()
+
+
 def decidir(pergunta: str, indice: IndiceBusca, tema_saude: bool = False, anterior: str = "") -> Decisao:
     """``tema_saude``: pergunta feita num vídeo de saúde. ``anterior``: última resposta, se foi de saúde."""
     pronta = resposta_pronta(pergunta)
@@ -135,11 +214,21 @@ def decidir(pergunta: str, indice: IndiceBusca, tema_saude: bool = False, anteri
     capitais = resposta_capitais(pergunta)
     if capitais:
         return Decisao(capitais)
-    return Decisao(resultados=_relevantes(pergunta, indice, COBERTURA_MINIMA))
+    ficha = ficha_pronta(pergunta)
+    if ficha:
+        return Decisao(ficha[0], (ficha[1],))
+    apoio = _apoio_das_fichas(pergunta) + _relevantes(pergunta, indice, COBERTURA_MINIMA)
+    return Decisao(resultados=apoio[:2])
 
 
 def _mudou_de_assunto(pergunta: str, indice: IndiceBusca) -> bool:
     """Pergunta curta, mas com todas as palavras num texto que não é de saúde (ex.: rios voadores)."""
+    if "cobra" in normalizar(pergunta).split():  # "a cobra era grande" não é pedido de lenda
+        return False
+    if ficha_pronta(pergunta, citar_titulo=True):
+        return True
+    if len(set(tokenizar(pergunta))) < 2:  # "posso queimar?" ainda é sobre a picada
+        return False
     achados = _relevantes(pergunta, indice, 1.0)
     return bool(achados) and not eh_saude(achados[0].trecho.texto)
 

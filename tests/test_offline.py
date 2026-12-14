@@ -8,7 +8,15 @@ import pytest
 
 from yara.config import SEED_DIR, get_settings
 from yara.offline.motores import OllamaCliente, VozOffline, preparar_audio
-from yara.offline.respostas import RESPOSTA_SEM_FONTE, carregar_respostas, continua_assunto, decidir, trechos_dos_videos
+from yara.offline.respostas import (
+    RESPOSTA_SEM_FONTE,
+    carregar_fichas,
+    carregar_respostas,
+    continua_assunto,
+    decidir,
+    ficha_pronta,
+    trechos_dos_videos,
+)
 from yara.services.llm import LLMError, LLMService
 from yara.services.rag import IndiceBusca
 from yara.services.speech import TranscricaoError
@@ -58,9 +66,7 @@ def test_saude_sem_fonte_nao_chega_na_ia(pergunta):
     ("pergunta", "ficha"),
     [
         ("O que são os rios voadores da Amazônia?", "Rios Voadores"),
-        ("Quem é o Curupira?", "Curupira"),
-        ("Conte a lenda da Cobra Grande", "Cobra Grande"),
-        ("como plantar sem queimada?", "Queimada"),
+        ("o curupira tem cabelo vermelho?", "Curupira"),
     ],
 )
 def test_outros_temas_vao_para_a_ia_com_apoio(pergunta, ficha):
@@ -72,6 +78,44 @@ def test_outros_temas_vao_para_a_ia_com_apoio(pergunta, ficha):
 def test_assunto_sem_texto_vai_para_a_ia_sem_apoio():
     decisao = decidir("Pesquei 12 peixes e dei 5. Com quantos fiquei?", IndiceBusca([]))
     assert not decisao.texto and not decisao.resultados
+
+
+def _sem_espacos(texto):
+    return "".join(texto.split())
+
+
+def test_toda_pergunta_aprovada_abre_a_propria_ficha():
+    for ficha in carregar_fichas():
+        for pergunta in ficha["perguntas"] + ficha["variacoes"]:
+            decisao = decidir(pergunta, FICHAS)
+            assert _sem_espacos(decisao.texto) == _sem_espacos(ficha["texto"]), pergunta
+            assert ficha["fonte"] in decisao.fontes[0] and not decisao.saude
+
+
+def test_fichas_de_saude_continuam_desligadas():
+    todas = json.loads((SEED_DIR / "fichas.json").read_text(encoding="utf-8"))
+    saude = [f for f in todas if f["modulo"] == "saude"]
+    assert len(saude) == 10 and not any(f["aprovado"] for f in saude)
+    assert len(carregar_fichas()) == 30
+    for ficha in saude:
+        for pergunta in ficha["perguntas"]:
+            assert ficha["texto"] not in decidir(pergunta, FICHAS).texto
+            assert ficha_pronta(pergunta) is None
+
+
+@pytest.mark.parametrize("pergunta", ["como fazer farinha?", "o boto é perigoso?", "quanto é 7 vezes 8?", "som do M", "bom dia"])
+def test_ficha_nao_responde_outra_pergunta(pergunta):
+    assert ficha_pronta(pergunta) is None
+
+
+def test_lenda_nao_vira_conselho_de_saude():
+    assert decidir("o encantado deixa a pessoa doente?", FICHAS).texto == RESPOSTA_SEM_FONTE
+
+
+@pytest.mark.parametrize("pergunta", ["posso queimar?", "e a água?", "posso passar terra?", "e o fogo?", "e com peixe?", "a cobra era grande"])
+def test_ficha_nao_interrompe_emergencia(pergunta):
+    cobra = decidir("cobra picou meu pai", FICHAS).texto
+    assert cobra in decidir(pergunta, FICHAS, anterior=cobra).texto
 
 
 def test_continuacao_de_saude_nao_chega_na_ia():
@@ -89,6 +133,7 @@ def test_continuacao_de_saude_nao_chega_na_ia():
 def test_mudar_de_assunto_depois_de_saude():
     cobra = decidir("cobra picou meu pai", FICHAS).texto
     assert not decidir("O que são os rios voadores?", FICHAS, anterior=cobra).saude
+    assert not decidir("Quem é o Curupira?", FICHAS, anterior=cobra).saude
 
 
 def test_saude_mostra_trecho_da_cartilha_sem_reescrever():
