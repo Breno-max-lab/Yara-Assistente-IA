@@ -1,9 +1,24 @@
 # 🌿 Yara • Assistente Educacional da Amazônia
 
+[![Testes](https://github.com/erik-breno/Yara-Assistente-IA/actions/workflows/testes.yml/badge.svg)](https://github.com/erik-breno/Yara-Assistente-IA/actions/workflows/testes.yml)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue)](LICENSE)
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+
 A Yara é uma assistente virtual por **voz e texto**, criada pelo **PET/UFOPA**
 para apoiar comunidades ribeirinhas, escolas e projetos de extensão da Amazônia.
 
-Projeto de pesquisa do **PET-IEG / Laboratório de Modelagem Computacional, UFOPA**.
+Projeto de pesquisa do **PET-IEG / Laboratório de Modelagem Computacional, UFOPA**, apresentado na Jornada Acadêmica da UFOPA e no InterPET 2026.
+
+![Tela de conversa da Yara](docs/img/yara-chat.jpg)
+
+## Destaques técnicos
+
+- **RAG híbrido:** busca por palavras (BM25, com tratamento de acentos e plurais) combinada com busca por significado (embeddings do Gemini); a resposta cita arquivo e página.
+- **Voz de ponta a ponta:** transcrição com Whisper e resposta em voz neural pt-BR.
+- **Duas formas de guardar dados com a mesma interface:** Supabase (PostgreSQL com RLS, chave secreta só no servidor) ou arquivos locais.
+- **Área do professor com login** pelo Supabase Auth, sem cadastro aberto.
+- **Qualidade:** testes com pytest e lint com ruff rodando no GitHub Actions a cada push.
 
 ## Contexto
 
@@ -17,6 +32,9 @@ Em muitas comunidades ribeirinhas o acesso a professores, materiais e internet �
 | 🗣️ **Alfabetização por voz** | Crianças e iniciantes | Trilha lúdica com figuras, letras e sons; a criança fala a palavra e ganha estrelas. Tem um *modo compatível* para Firefox e iPhone. |
 | 🩺🌱🛶 **Vídeos** | Comunidade | Saúde, Educação Ambiental e Cultura: vídeos com resumo em áudio e uma tutora para tirar dúvidas. |
 | 🎓 **Área do Professor** | Educadores (com login) | Gera planos de aula, provas com gabarito, apostilas e dinâmicas (exporta para Word). Faz a curadoria dos vídeos, cuida dos documentos e acompanha as avaliações das respostas. |
+
+
+![Trilha de alfabetização por voz](docs/img/yara-alfabetizacao.jpg)
 
 ---
 
@@ -175,12 +193,16 @@ Para mudar a trilha de alfabetização, edite `data/seed/trilha_alfabetizacao.js
 
 ## 🗺️ Roadmap
 
-- [ ] Modo 100% offline com modelo local (Ollama) para comunidades sem internet
+- [ ] Versão offline para comunidades sem internet (`YARA_MODO=offline`), em desenvolvimento no branch [`offline`](https://github.com/erik-breno/Yara-Assistente-IA/tree/offline)
 
 ## 📣 Publicações e apresentações
 
 - Jornada Acadêmica da UFOPA
 - InterPET 2026
+
+## 📄 Licença
+
+Código sob a [licença MIT](LICENSE).
 
 ## 👤 Autor
 
