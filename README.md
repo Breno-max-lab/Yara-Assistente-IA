@@ -10,7 +10,7 @@ para apoiar comunidades ribeirinhas, escolas e projetos de extensão da Amazôni
 
 Projeto de pesquisa do **PET-IEG / Laboratório de Modelagem Computacional, UFOPA**, apresentado na Jornada Acadêmica da UFOPA e no InterPET 2026.
 
-![Tela de conversa da Yara](docs/img/yara-chat.jpg)
+![Conversa com a Yara no modo offline, com respostas que citam as fontes](docs/img/yara-conversa.jpg)
 
 ## Destaques técnicos
 
