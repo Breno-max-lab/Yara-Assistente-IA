@@ -1,0 +1,663 @@
+[
+  {
+    "numero": 1,
+    "modulo": "ambiental",
+    "titulo": "O que é a várzea",
+    "perguntas": [
+      "O que é várzea?",
+      "Que terra alaga na cheia?"
+    ],
+    "texto": "A várzea é a terra que alaga em uma parte do ano, quando o rio enche. As árvores da várzea aguentam ficar com a raiz debaixo d'água. Quando a água baixa, a terra fica cheia de nutrientes que o rio trouxe. É a hora boa de plantar.",
+    "fonte": "Na comunidade eu aprendo (Instituto Mamirauá)",
+    "paginas_pdf": "10 a 12",
+    "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Na-comunidade-eu-aprendo-conservando-o-nosso-ambiente.pdf",
+    "variacoes": [],
+    "aprovado": true
+  },
+  {
+    "numero": 2,
+    "modulo": "ambiental",
+    "titulo": "O que é a terra firme",
+    "perguntas": [
+      "O que é terra firme?",
+      "Qual a diferença entre várzea e terra firme?"
+    ],
+    "texto": "A terra firme é a terra que o rio não costuma alagar. As árvores crescem um pouco mais do que na várzea, e há maior variedade de animais. A diferença é esta: a várzea alaga todo ano e tem terra mais rica; a terra firme não alaga e tem terra um pouco mais pobre.",
+    "fonte": "Na comunidade eu aprendo (Instituto Mamirauá)",
+    "paginas_pdf": "14",
+    "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Na-comunidade-eu-aprendo-conservando-o-nosso-ambiente.pdf",
+    "variacoes": [
+      "Que terra não alaga?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 3,
+    "modulo": "ambiental",
+    "titulo": "Por que o rio enche e seca",
+    "perguntas": [
+      "Por que o rio sobe e desce todo ano?",
+      "O que causa a cheia do rio?"
+    ],
+    "texto": "O rio enche porque chove muito nas cabeceiras, que é onde os rios nascem. O gelo das montanhas dos Andes, quando derrete, também ajuda. Essa água desce para a Amazônia, que tem forma de bacia, e alaga a floresta. Isso acontece todos os anos.",
+    "fonte": "Na comunidade eu aprendo (Instituto Mamirauá)",
+    "paginas_pdf": "13",
+    "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Na-comunidade-eu-aprendo-conservando-o-nosso-ambiente.pdf",
+    "variacoes": [
+      "Por que o Tapajós enche?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 4,
+    "modulo": "ambiental",
+    "titulo": "Como se vive na várzea",
+    "perguntas": [
+      "Como são as casas na várzea?",
+      "O que as famílias fazem na cheia?"
+    ],
+    "texto": "Na várzea, as casas são altas ou ficam em cima de troncos que boiam. Assim a família continua morando ali quando o rio enche. Às vezes é preciso levantar o assoalho para a água não molhar os móveis. Se a cheia for muito grande, algumas famílias vão para outro lugar e voltam quando a água baixa.",
+    "fonte": "Na comunidade eu aprendo (Instituto Mamirauá)",
+    "paginas_pdf": "11",
+    "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Na-comunidade-eu-aprendo-conservando-o-nosso-ambiente.pdf",
+    "variacoes": [
+      "Como é morar na várzea?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 5,
+    "modulo": "ambiental",
+    "titulo": "O que é polinização",
+    "perguntas": [
+      "O que é polinização?",
+      "Para que servem as borboletas nas flores?"
+    ],
+    "texto": "Polinização é quando o pólen, um pozinho da flor, vai de uma flor para outra. O vento e os animais, como a borboleta, fazem esse trabalho. Depois disso, a flor vira fruto, e dentro do fruto fica a semente. Sem polinização, muitas plantas não dão fruto.",
+    "fonte": "Na comunidade eu aprendo (Instituto Mamirauá)",
+    "paginas_pdf": "20",
+    "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Na-comunidade-eu-aprendo-conservando-o-nosso-ambiente.pdf",
+    "variacoes": [
+      "Como a flor vira fruto?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 6,
+    "modulo": "ambiental",
+    "titulo": "Como os animais espalham sementes",
+    "perguntas": [
+      "Como as sementes se espalham na floresta?",
+      "Como os bichos ajudam a floresta a crescer?"
+    ],
+    "texto": "Os animais ajudam a plantar a floresta. Alguns levam sementes grudadas no corpo. Outros comem o fruto e deixam a semente cair em outro lugar, ou nas fezes. Assim nascem plantas novas longe da planta-mãe. Isso se chama dispersão.",
+    "fonte": "Na comunidade eu aprendo (Instituto Mamirauá)",
+    "paginas_pdf": "21",
+    "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Na-comunidade-eu-aprendo-conservando-o-nosso-ambiente.pdf",
+    "variacoes": [
+      "Que bicho leva semente?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 7,
+    "modulo": "ambiental",
+    "titulo": "Por que não derrubar as árvores da beira do lago",
+    "perguntas": [
+      "Por que não cortar as árvores da beira do lago?",
+      "Desmatar faz o peixe sumir?"
+    ],
+    "texto": "Muitos peixes comem as sementes que caem das árvores da beira do lago. Se as árvores forem cortadas, o peixe fica sem comida e vai embora. Então a família que pesca ali também fica sem alimento. Cuidar da mata da beira é cuidar do peixe.",
+    "fonte": "Na comunidade eu aprendo (Instituto Mamirauá)",
+    "paginas_pdf": "22 e 23",
+    "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Na-comunidade-eu-aprendo-conservando-o-nosso-ambiente.pdf",
+    "variacoes": [],
+    "aprovado": true
+  },
+  {
+    "numero": 8,
+    "modulo": "ambiental",
+    "titulo": "Como fazer mudas",
+    "perguntas": [
+      "Como fazer mudas?",
+      "Como plantar sementes em casa?"
+    ],
+    "texto": "1. Encha uma vasilha com terra-preta ou paú. Pode ser lata ou caixa de leite usada. 2. Coloque as sementes e cubra com um pouco de terra. 3. Regue. 4. Proteja do sol. 5. Regue de manhã e no fim da tarde. 6. Quando a muda tiver uns 30 centímetros, ela já pode ir para o lugar definitivo.",
+    "fonte": "Na comunidade eu aprendo (Instituto Mamirauá)",
+    "paginas_pdf": "26 e 27",
+    "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Na-comunidade-eu-aprendo-conservando-o-nosso-ambiente.pdf",
+    "variacoes": [
+      "Como fazer uma muda de açaí?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 9,
+    "modulo": "ambiental",
+    "titulo": "Como plantar a muda no chão",
+    "perguntas": [
+      "Como plantar uma muda de árvore?",
+      "Onde é bom plantar mudas?"
+    ],
+    "texto": "1. Faça um buraco um pouco maior que a vasilha da muda. 2. Tire a vasilha e coloque a muda com a terra, sem machucar a raiz. 3. Devolva a terra com cuidado. Pode misturar esterco. 4. Regue. Bons lugares são beiras desmatadas de rio, lago e igarapé, capoeiras e roças abandonadas.",
+    "fonte": "Na comunidade eu aprendo (Instituto Mamirauá)",
+    "paginas_pdf": "30 e 31",
+    "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Na-comunidade-eu-aprendo-conservando-o-nosso-ambiente.pdf",
+    "variacoes": [
+      "Como planto a muda?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 10,
+    "modulo": "ambiental",
+    "titulo": "Por que fazer roça sem fogo",
+    "perguntas": [
+      "Por que não queimar a roça?",
+      "Quais as vantagens da roça sem fogo?"
+    ],
+    "texto": "Na roça sem fogo, o mato cortado fica no chão e cobre a terra. Essa cobertura guarda a umidade, aduba a terra aos poucos e diminui a erosão. Também nasce bem menos mato do que na roça de derruba e queima. E, sem queimar, vai menos fumaça e carbono para o ar. No começo dá mais trabalho, mas depois se capina menos.",
+    "fonte": "Roça sem fogo (Embrapa Amazônia Oriental)",
+    "paginas_pdf": "20 e 21",
+    "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/902615/1/Rocasemfogo.pdf",
+    "variacoes": [
+      "Pode queimar a roça?",
+      "É melhor queimar a roça?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 11,
+    "modulo": "ambiental",
+    "titulo": "Como fazer roça sem fogo",
+    "perguntas": [
+      "Como fazer roça sem queimar?",
+      "Qual o passo a passo da roça sem fogo?"
+    ],
+    "texto": "1. Marque a área, no máximo uma tarefa por vez. 2. Corte o mato fino rente ao chão. 3. Escolha as árvores úteis que vão ficar, como fruteiras. 4. Corte as outras e separe a madeira. 5. Pique os galhos e deixe bem baixos, cobrindo o chão. 6. Afaste a palhada, abra as covas e plante. Use bota, luva, óculos e capacete.",
+    "fonte": "Roça sem fogo (Embrapa Amazônia Oriental)",
+    "paginas_pdf": "11 a 18",
+    "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/902615/1/Rocasemfogo.pdf",
+    "variacoes": [
+      "Como plantar sem queimada?",
+      "Como preparar roça sem queimada?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 12,
+    "modulo": "ambiental",
+    "titulo": "O que é o desmatamento",
+    "perguntas": [
+      "O que causa o desmatamento?",
+      "Por que o desmatamento é ruim?"
+    ],
+    "texto": "Desmatamento é a derrubada da floresta. Na Amazônia, as causas principais são abrir pasto para gado, plantar soja, tirar madeira ilegal, garimpo e invasão de terras públicas. Com isso, animais e plantas desaparecem, a terra enfraquece e o clima esquenta. A floresta também ajuda a formar as chuvas.",
+    "fonte": "Amazônia pede Socorro (Museu Goeldi)",
+    "paginas_pdf": "5 e 7",
+    "url": "https://www.gov.br/museugoeldi/pt-br/a-instituicao/difusao-cientifica/publicacao/cartilhas/cartilha-amazonia-pede-socorro.pdf/@@download/file",
+    "variacoes": [
+      "Por que estão derrubando a floresta?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 13,
+    "modulo": "ambiental",
+    "titulo": "O que as queimadas causam",
+    "perguntas": [
+      "Por que as queimadas são perigosas?",
+      "O que a fumaça da queimada faz?"
+    ],
+    "texto": "Na Amazônia, as queimadas vêm principalmente do desmatamento e do manejo de pastos. O fogo muitas vezes escapa e vira incêndio na floresta. A fumaça suja o ar, pode causar problemas de respiração e piora as mudanças do clima.",
+    "fonte": "Amazônia pede Socorro (Museu Goeldi)",
+    "paginas_pdf": "6 e 9",
+    "url": "https://www.gov.br/museugoeldi/pt-br/a-instituicao/difusao-cientifica/publicacao/cartilhas/cartilha-amazonia-pede-socorro.pdf/@@download/file",
+    "variacoes": [
+      "A fumaça do fogo faz mal?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 14,
+    "modulo": "ambiental",
+    "titulo": "Boto é peixe ou mamífero",
+    "perguntas": [
+      "O boto é peixe ou mamífero?",
+      "O boto respira debaixo da água?"
+    ],
+    "texto": "O boto é mamífero, não é peixe. Ele é um golfinho de rio e precisa subir para respirar. Por isso, pode morrer afogado se ficar preso na rede de pesca. O boto come peixes, tartarugas e caranguejos. No Brasil, os mais conhecidos são o boto-vermelho, ou cor-de-rosa, e o tucuxi. Os dois vivem no rio Tapajós.",
+    "fonte": "Coexistência com botos (WWF-Brasil)",
+    "paginas_pdf": "3 e 4",
+    "url": "https://uruatapera.com/wp-content/uploads/2025/10/cartilha_coexistencia-com-botos.pdf",
+    "variacoes": [
+      "O que é o tucuxi?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 15,
+    "modulo": "ambiental",
+    "titulo": "Por que proteger o boto",
+    "perguntas": [
+      "Por que não se deve matar o boto?",
+      "O que ameaça os botos?"
+    ],
+    "texto": "Quando há boto, é sinal de que o rio tem peixe e água boa. Os botos estão diminuindo no Brasil. Eles morrem presos em redes ou são mortos por gente. Também sofrem com a falta de peixe, as barragens, o desmatamento, o mercúrio do garimpo e os venenos da plantação. Cuidar do boto é cuidar do rio de todos.",
+    "fonte": "Coexistência com botos (WWF-Brasil)",
+    "paginas_pdf": "3 a 5",
+    "url": "https://uruatapera.com/wp-content/uploads/2025/10/cartilha_coexistencia-com-botos.pdf",
+    "variacoes": [
+      "Pode matar o boto?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 16,
+    "modulo": "ambiental",
+    "titulo": "Como é o peixe-boi",
+    "perguntas": [
+      "O que o peixe-boi come?",
+      "O peixe-boi é peixe?"
+    ],
+    "texto": "O peixe-boi da Amazônia é um mamífero, não é peixe. Ele vive na água doce, mas sobe para respirar. Come plantas, como aguapé, murerê e canarana. Adulto, chega a uns 3 metros e 420 quilos. O filhote mama e fica com a mãe por cerca de dois anos.",
+    "fonte": "Unidos pelo Peixe-Boi Amazônico (Ibama)",
+    "paginas_pdf": "4 a 6",
+    "url": "https://www.gov.br/ibama/pt-br/centrais-de-conteudo/publicacoes/arquivos/Revistas/20251030_revista_passatempos_peixeboi_amazonico_a5_digital_defeso.pdf",
+    "variacoes": [],
+    "aprovado": true
+  },
+  {
+    "numero": 17,
+    "modulo": "ambiental",
+    "titulo": "Por que proteger o peixe-boi",
+    "perguntas": [
+      "Para que serve o peixe-boi no rio?",
+      "Por que o peixe-boi corre perigo?"
+    ],
+    "texto": "O peixe-boi é o jardineiro do rio. Ele come as plantas da água e não deixa que elas fechem o caminho. As fezes dele adubam a água e espalham sementes. A fêmea tem só um filhote por vez, e ele demora a crescer. Por isso, a caça ilegal, o desmatamento e a poluição podem acabar com a espécie.",
+    "fonte": "Unidos pelo Peixe-Boi Amazônico (Ibama)",
+    "paginas_pdf": "12 e 26",
+    "url": "https://www.gov.br/ibama/pt-br/centrais-de-conteudo/publicacoes/arquivos/Revistas/20251030_revista_passatempos_peixeboi_amazonico_a5_digital_defeso.pdf",
+    "variacoes": [
+      "O peixe-boi está acabando?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 18,
+    "modulo": "ambiental",
+    "titulo": "O que é a mudança do clima",
+    "perguntas": [
+      "O que é mudança do clima?",
+      "Por que a seca está mais forte?"
+    ],
+    "texto": "Em volta da Terra existe uma camada de ar que guarda calor. Alguns gases fazem essa camada guardar calor demais. Eles vêm das indústrias, das cidades, das queimadas, do desmatamento e de grandes criações de gado. Por isso há secas mais fortes, temporais e muito calor.",
+    "fonte": "Unidos pelo Peixe-Boi Amazônico (Ibama)",
+    "paginas_pdf": "28",
+    "url": "https://www.gov.br/ibama/pt-br/centrais-de-conteudo/publicacoes/arquivos/Revistas/20251030_revista_passatempos_peixeboi_amazonico_a5_digital_defeso.pdf",
+    "variacoes": [
+      "Por que faz tanto calor?",
+      "Por que está tão quente?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 19,
+    "modulo": "cultura",
+    "titulo": "O que são os encantados",
+    "perguntas": [
+      "O que são os encantados?",
+      "O que é o encante?"
+    ],
+    "texto": "Nas histórias do Baixo Amazonas, encantados são seres que vivem no fundo dos rios e igarapés, em cidades bonitas onde tudo brilha. Eles podem aparecer como bicho ou como gente. Os pajés são as pessoas que conversam com eles. Muitos moradores contam essas histórias com respeito, porque fazem parte da sua crença.",
+    "fonte": "Isso tudo é encantado (UFOPA)",
+    "paginas_pdf": "28 e 33",
+    "url": "https://repositorio.ufopa.edu.br/jspui/bitstream/123456789/958/1/Livro_IssoTudoeEncantado.pdf",
+    "variacoes": [
+      "Quem são os pajés?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 20,
+    "modulo": "cultura",
+    "titulo": "Quem é o Curupira",
+    "perguntas": [
+      "Quem é o Curupira?",
+      "O que a curupira faz com o caçador?"
+    ],
+    "texto": "O Curupira é o protetor da mata e das caças. Quando o caçador ouve o assovio dele, é aviso para ir embora. Quem abusa pode se perder na mata. No baixo Tapajós, muitos dizem que ele parece um menino. Outros falam a Curupira, uma velha, a Mãe do mato. Para escapar, contam que se deixa um trançado de palha: ele se distrai desmanchando.",
+    "fonte": "Isso tudo é encantado (UFOPA)",
+    "paginas_pdf": "24 a 27",
+    "url": "https://repositorio.ufopa.edu.br/jspui/bitstream/123456789/958/1/Livro_IssoTudoeEncantado.pdf",
+    "variacoes": [],
+    "aprovado": true
+  },
+  {
+    "numero": 21,
+    "modulo": "cultura",
+    "titulo": "A Cobra Grande",
+    "perguntas": [
+      "Quem é a Cobra Grande?",
+      "Onde mora a Cobra Grande?"
+    ],
+    "texto": "A Cobra Grande é uma cobra enorme das histórias da Amazônia, que mora no fundo do rio. À noite, seus olhos brilham como dois faróis. Contam que ela aparece no temporal e vira canoas. No rio Tapajós existe a ilha Boiuçu, nome que quer dizer cobra grande em nheengatu. Também contam que há uma debaixo da igreja de Sant'Ana, em Óbidos. Se ela se mexer, a cidade vai para o fundo.",
+    "fonte": "Isso tudo é encantado (UFOPA)",
+    "paginas_pdf": "31 e 32",
+    "url": "https://repositorio.ufopa.edu.br/jspui/bitstream/123456789/958/1/Livro_IssoTudoeEncantado.pdf",
+    "variacoes": [
+      "Tem cobra grande em Óbidos?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 22,
+    "modulo": "cultura",
+    "titulo": "A lenda do Boto",
+    "perguntas": [
+      "Qual é a lenda do boto?",
+      "O boto vira gente?"
+    ],
+    "texto": "Contam que o Boto vira um rapaz bonito e aparece nas festas da beira do rio para namorar as moças. Também há histórias da Bota, que vira mulher. No Baixo Amazonas, muita gente tem medo dele, porque quem ele encanta pode adoecer. O boto das histórias é o vermelho. O tucuxi é visto como amigo, que ajuda pescadores e náufragos.",
+    "fonte": "Isso tudo é encantado (UFOPA)",
+    "paginas_pdf": "28 e 29",
+    "url": "https://repositorio.ufopa.edu.br/jspui/bitstream/123456789/958/1/Livro_IssoTudoeEncantado.pdf",
+    "variacoes": [
+      "O boto vira homem?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 23,
+    "modulo": "cultura",
+    "titulo": "Norato e sua irmã",
+    "perguntas": [
+      "Quem é Norato?",
+      "Quem são Noratinho e Mariinha?"
+    ],
+    "texto": "Contam em Pinhel, no rio Tapajós, que uma mulher achou dois ovos na beira do lago e guardou em casa. Dos ovos nasceram duas crianças: Noratinho e Mariinha. Norato é uma Cobra Grande encantada. Os pajés dizem que ele é muito bom. Essa história muda um pouco de um lugar para outro.",
+    "fonte": "Isso tudo é encantado (UFOPA)",
+    "paginas_pdf": "33 e 111 a 114",
+    "url": "https://repositorio.ufopa.edu.br/jspui/bitstream/123456789/958/1/Livro_IssoTudoeEncantado.pdf",
+    "variacoes": [],
+    "aprovado": true
+  },
+  {
+    "numero": 24,
+    "modulo": "cultura",
+    "titulo": "O Jurupari e o Mapinguari",
+    "perguntas": [
+      "Quem é o Mapinguari?",
+      "Quem é o Jurupari?"
+    ],
+    "texto": "Nas histórias do Baixo Amazonas, Jurupari e Mapinguari são quase o mesmo bicho. Ele é gigante e peludo, tem um olho só na testa e a boca na barriga. Nem bala de chumbo fura a pele dele. Ele vem gritando, e por isso dá tempo de fugir. Vive no fundo da mata e vai embora quando a floresta é destruída.",
+    "fonte": "Isso tudo é encantado (UFOPA)",
+    "paginas_pdf": "25",
+    "url": "https://repositorio.ufopa.edu.br/jspui/bitstream/123456789/958/1/Livro_IssoTudoeEncantado.pdf",
+    "variacoes": [],
+    "aprovado": true
+  },
+  {
+    "numero": 25,
+    "modulo": "cultura",
+    "titulo": "O que é o xibé",
+    "perguntas": [
+      "O que é xibé?",
+      "Como se toma o xibé?"
+    ],
+    "texto": "Xibé, ou chibé, é farinha de mandioca com água. Pode ser tomado puro ou com peixe ou carne. Tem gente que põe pimenta, açúcar ou limão. Cozido, vira o caribé. O xibé é um símbolo da vida no interior da Amazônia e deu nome a um programa de rádio de Santarém, A Hora do Xibé.",
+    "fonte": "Isso tudo é encantado (UFOPA)",
+    "paginas_pdf": "13 e 14",
+    "url": "https://repositorio.ufopa.edu.br/jspui/bitstream/123456789/958/1/Livro_IssoTudoeEncantado.pdf",
+    "variacoes": [
+      "O que é caribé?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 26,
+    "modulo": "cultura",
+    "titulo": "O que é sapopema",
+    "perguntas": [
+      "O que é sapopema?",
+      "Que raiz parece uma tábua?"
+    ],
+    "texto": "Sapopema é a raiz alta e achatada de algumas árvores grandes, como a samaumeira. Ela fica fora da terra e parece uma tábua. A palavra vem do tupi e quer dizer raiz chata. Quando alguém bate nela, o som vai longe. Contam que o Curupira gosta de bater nas sapopemas.",
+    "fonte": "Isso tudo é encantado (UFOPA)",
+    "paginas_pdf": "25",
+    "url": "https://repositorio.ufopa.edu.br/jspui/bitstream/123456789/958/1/Livro_IssoTudoeEncantado.pdf",
+    "variacoes": [],
+    "aprovado": true
+  },
+  {
+    "numero": 27,
+    "modulo": "alfabetizacao",
+    "titulo": "O que é sílaba",
+    "perguntas": [
+      "O que é uma sílaba?",
+      "Como separar sílabas?"
+    ],
+    "texto": "Sílaba é cada pedacinho da palavra que a gente fala de uma vez. Bata uma palma para cada pedaço: BO-LA tem duas palmas. FA-RI-NHA tem três. TU-CU-NA-RÉ tem quatro.",
+    "fonte": "Alfabetização de Jovens e Adultos de Caxiuanã (ICMBio)",
+    "paginas_pdf": "6 a 10",
+    "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/18025/AJA-CAXIUANA_EBOOK-PDF.pdf",
+    "variacoes": [
+      "Quantas sílabas tem bola?"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 28,
+    "modulo": "alfabetizacao",
+    "titulo": "Sílabas de palavras da região",
+    "perguntas": [
+      "Quais são as sílabas de farinha?",
+      "Como separo as sílabas de tucunaré, enxada, zagaia e balsa?"
+    ],
+    "texto": "FARINHA: FA-RI-NHA. TUCUNARÉ: TU-CU-NA-RÉ. ENXADA: EN-XA-DA. REGATÃO: RE-GA-TÃO. COMUNIDADE: CO-MU-NI-DA-DE. GUARIBA: GUA-RI-BA. BALSA: BAL-SA. OURIÇO: OU-RI-ÇO. CASCO: CAS-CO. ZAGAIA: ZA-GAI-A. JEJU: JE-JU. FAMÍLIA: FA-MÍ-LIA.",
+    "fonte": "Alfabetização de Jovens e Adultos de Caxiuanã (ICMBio)",
+    "paginas_pdf": "6 a 17",
+    "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/18025/AJA-CAXIUANA_EBOOK-PDF.pdf",
+    "variacoes": [
+      "Sílabas de farinha",
+      "Sílabas de tucunaré",
+      "Sílabas de enxada",
+      "Sílabas de regatão",
+      "Sílabas de comunidade",
+      "Sílabas de guariba",
+      "Sílabas de balsa",
+      "Sílabas de ouriço",
+      "Sílabas de casco",
+      "Sílabas de zagaia",
+      "Sílabas de jeju",
+      "Sílabas de família"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 29,
+    "modulo": "alfabetizacao",
+    "titulo": "O som de NH e CH",
+    "perguntas": [
+      "Como se lê NH?",
+      "Que palavras têm CH?"
+    ],
+    "texto": "Duas letras juntas podem fazer um som só. N com H: NHA, NHE, NHI, NHO, NHU, como em FA-RI-NHA. C com H: CHA, CHE, CHI, CHO, CHU, como em CHU-VA.",
+    "fonte": "Alfabetização de Jovens e Adultos de Caxiuanã (ICMBio)",
+    "paginas_pdf": "7 e 8",
+    "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/18025/AJA-CAXIUANA_EBOOK-PDF.pdf",
+    "variacoes": [
+      "Palavra com NH",
+      "Palavra com CH"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 30,
+    "modulo": "alfabetizacao",
+    "titulo": "O som do G",
+    "perguntas": [
+      "Como se lê a letra G?",
+      "Quando o G tem som de J?"
+    ],
+    "texto": "O G tem dois sons. Antes de A, O e U, o som é forte: GA, GO, GU, como em RE-GA-TÃO. Antes de E e I, o som é de J: GE, GI, como em GE-LO.",
+    "fonte": "Alfabetização de Jovens e Adultos de Caxiuanã (ICMBio)",
+    "paginas_pdf": "9, 12 e 17",
+    "url": "https://ava.icmbio.gov.br/pluginfile.php/4592/mod_data/content/18025/AJA-CAXIUANA_EBOOK-PDF.pdf",
+    "variacoes": [
+      "O som da letra G"
+    ],
+    "aprovado": true
+  },
+  {
+    "numero": 31,
+    "modulo": "saude",
+    "titulo": "Picada de aranha ou escorpião",
+    "perguntas": [
+      "Fui picado por uma aranha, o que eu faço?",
+      "Escorpião picou meu filho"
+    ],
+    "texto": "Procure atendimento médico imediatamente. Se não atrasar a ida, lave o local com água e sabão. Compressa morna pode aliviar a dor. Tire anel, pulseira e sapato apertado. Deixe a parte picada levantada e a pessoa em repouso. Se puder, tire foto do animal. Não amarre, não corte, não queime, não esprema e não chupe. Não passe café, álcool, terra nem folhas, e não faça curativo. Não dê bebida alcoólica.",
+    "fonte": "Guia de Animais Peçonhentos do Brasil (Ministério da Saúde)",
+    "paginas_pdf": "164 e 165",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_animais_peconhentos_brasil.pdf",
+    "variacoes": [],
+    "aprovado": false
+  },
+  {
+    "numero": 32,
+    "modulo": "saude",
+    "titulo": "Como evitar picada de cobra",
+    "perguntas": [
+      "Como evitar picada de cobra?",
+      "Como não deixar cobra chegar perto de casa?"
+    ],
+    "texto": "Use bota de cano alto ou perneira na mata e na roça: isso evita cerca de 75 em cada 100 acidentes. Não ponha a mão em buracos. Use luvas de couro para mexer em lenha, palha e folha seca. Olhe bem o caminho, principalmente de manhã cedo e no fim da tarde. Em volta de casa, corte o mato e não junte lixo, que atrai rato, e rato atrai cobra.",
+    "fonte": "Guia de Animais Peçonhentos do Brasil (Ministério da Saúde)",
+    "paginas_pdf": "160 e 161",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_animais_peconhentos_brasil.pdf",
+    "variacoes": [],
+    "aprovado": false
+  },
+  {
+    "numero": 33,
+    "modulo": "saude",
+    "titulo": "Como evitar aranha e escorpião",
+    "perguntas": [
+      "Como evitar escorpião em casa?",
+      "Como evitar picada de aranha?"
+    ],
+    "texto": "Sacuda a roupa e o sapato antes de usar. Afaste a cama e o berço da parede. Não deixe o lençol nem o mosquiteiro encostar no chão. Não ponha a mão em buracos, debaixo de pedras ou em troncos podres. Feche as frestas da casa. Não junte entulho nem lixo: barata é comida de escorpião.",
+    "fonte": "Guia de Animais Peçonhentos do Brasil (Ministério da Saúde)",
+    "paginas_pdf": "161 e 162",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_animais_peconhentos_brasil.pdf",
+    "variacoes": [],
+    "aprovado": false
+  },
+  {
+    "numero": 34,
+    "modulo": "saude",
+    "titulo": "Lagarta que queima",
+    "perguntas": [
+      "Encostei numa lagarta e queimou, o que faço?",
+      "Como evitar acidente com lagarta de fogo?"
+    ],
+    "texto": "Procure atendimento médico. Lave o local com água fria ou gelada e sabão. Não passe nenhum produto. Se puder, tire foto da lagarta, sem tocar nela. Para evitar, olhe bem os troncos, as folhas e os galhos antes de pegar, use luva de couro e ensine as crianças a olhar antes de brincar.",
+    "fonte": "Guia de Animais Peçonhentos do Brasil (Ministério da Saúde)",
+    "paginas_pdf": "162, 164 e 165",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_animais_peconhentos_brasil.pdf",
+    "variacoes": [],
+    "aprovado": false
+  },
+  {
+    "numero": 35,
+    "modulo": "saude",
+    "titulo": "Por que evitar ultraprocessados",
+    "perguntas": [
+      "O que é alimento ultraprocessado?",
+      "Macarrão instantâneo e refrigerante fazem mal?"
+    ],
+    "texto": "Ultraprocessados são produtos de fábrica, como refrigerante, salgadinho de pacote, biscoito recheado, salsicha e macarrão instantâneo. Eles têm muito açúcar, sal ou gordura, e é fácil comer demais. Prefira comida feita em casa, com alimentos como peixe, farinha, arroz, feijão, frutas e verduras. Em vez de refrigerante, beba água.",
+    "fonte": "Guia Alimentar para a População Brasileira (Ministério da Saúde)",
+    "paginas_pdf": "42, 43, 48 e 127",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+    "variacoes": [],
+    "aprovado": false
+  },
+  {
+    "numero": 36,
+    "modulo": "saude",
+    "titulo": "Até quando o bebê deve mamar",
+    "perguntas": [
+      "Até que idade o bebê deve mamar?",
+      "Posso dar água ou chá para o bebê?"
+    ],
+    "texto": "Até os 6 meses, o bebê só precisa do leite do peito. Não precisa de água, chá, suco nem outro leite. Dar água ou chá antes disso pode atrapalhar a amamentação e aumentar o risco de doença. Depois dos 6 meses, continue dando o peito até os 2 anos ou mais. No calor, ofereça o peito mais vezes.",
+    "fonte": "Caderneta da Criança (Ministério da Saúde)",
+    "paginas_pdf": "26",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/caderneta_crianca_menina_passaporte_cidadania_7ed.pdf",
+    "variacoes": [],
+    "aprovado": false
+  },
+  {
+    "numero": 37,
+    "modulo": "saude",
+    "titulo": "O que o bebê come depois dos 6 meses",
+    "perguntas": [
+      "O que dar de comer ao bebê de 6 meses?",
+      "Bebê pode comer açúcar?"
+    ],
+    "texto": "A partir dos 6 meses, além do peito, dê comida de verdade, a mesma da família, bem amassada. Dê água boa para beber, e não suco ou refrigerante. Não dê açúcar, nem nada com açúcar, até os 2 anos. Não dê ultraprocessados, como biscoito recheado e salgadinho. Lave bem as mãos antes de preparar a comida.",
+    "fonte": "Caderneta da Criança (Ministério da Saúde)",
+    "paginas_pdf": "36",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/caderneta_crianca_menina_passaporte_cidadania_7ed.pdf",
+    "variacoes": [],
+    "aprovado": false
+  },
+  {
+    "numero": 38,
+    "modulo": "saude",
+    "titulo": "Sinais de perigo na criança",
+    "perguntas": [
+      "Quando levar a criança para a urgência?",
+      "Quais os sinais de perigo no bebê?"
+    ],
+    "texto": "Leve a criança ao serviço de saúde imediatamente se ela tiver: dificuldade para respirar ou respiração rápida; não conseguir mamar ou beber; vomitar tudo; estiver muito sonolenta e difícil de acordar; convulsão ou desmaio; pele sem elasticidade; ou manchas vermelhas ou roxas na pele. No bebê com menos de 2 meses, também são sinais: febre a partir de 37,5 graus, corpo frio (35,5 graus ou menos), moleza, pus no ouvido, urina escura e sangue nas fezes. Se não conseguir levar, ligue para o SAMU: 192.",
+    "fonte": "Caderneta da Criança (Ministério da Saúde)",
+    "paginas_pdf": "25",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/caderneta_crianca_menina_passaporte_cidadania_7ed.pdf",
+    "variacoes": [],
+    "aprovado": false
+  },
+  {
+    "numero": 39,
+    "modulo": "saude",
+    "titulo": "Como preparar o soro do envelope",
+    "perguntas": [
+      "Como preparar o soro de reidratação?",
+      "Como dar soro para criança com diarreia?"
+    ],
+    "texto": "Use 1 litro de água fervida ou filtrada. Despeje todo o pó de 1 envelope e misture. Não ponha açúcar nem sal, e não ferva depois de pronto. Use em até 24 horas. Dê às colheradas depois de cada evacuação ou vômito. Se a criança vomitar, espere 10 minutos e dê de novo, devagar. O soro não cura a diarreia, mas evita a desidratação. Olhos fundos, muita sede, boca seca, choro sem lágrima e pouca urina são sinais para ir ao serviço de saúde.",
+    "fonte": "Caderneta da Criança (Ministério da Saúde)",
+    "paginas_pdf": "23",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/caderneta_crianca_menina_passaporte_cidadania_7ed.pdf",
+    "variacoes": [],
+    "aprovado": false
+  },
+  {
+    "numero": 40,
+    "modulo": "saude",
+    "titulo": "Como o bebê deve dormir",
+    "perguntas": [
+      "Como colocar o bebê para dormir?",
+      "O bebê pode dormir de bruços?"
+    ],
+    "texto": "Coloque o bebê para dormir de barriga para cima, em lugar limpo, calmo e arejado. Veja se a boca e o nariz estão descobertos. Não use travesseiro nem cobertor: vista o bebê com roupa certa para o clima. Nos primeiros meses, deixe o berço ou a rede dele ao lado da cama ou da rede dos pais.",
+    "fonte": "Caderneta da Criança (Ministério da Saúde)",
+    "paginas_pdf": "19",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/caderneta_crianca_menina_passaporte_cidadania_7ed.pdf",
+    "variacoes": [],
+    "aprovado": false
+  }
+]

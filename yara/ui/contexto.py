@@ -6,7 +6,9 @@ import base64
 
 import streamlit as st
 
-from yara.config import ASSETS_DIR, Settings, get_settings
+from yara.config import ASSETS_DIR, MODULOS_VIDEO, Settings, get_settings
+from yara.offline.motores import OllamaCliente, VozOffline
+from yara.offline.respostas import trechos_dos_videos
 from yara.services import tts
 from yara.services.auth import Professor
 from yara.services.embeddings import GeminiEmbedder
@@ -14,6 +16,7 @@ from yara.services.llm import LLMService
 from yara.services.rag import IndiceBusca
 from yara.services.speech import SpeechService
 from yara.storage import Repositorio, criar_repositorio
+from yara.storage.models import STATUS_PUBLICADO
 
 
 def settings() -> Settings:
@@ -28,12 +31,16 @@ def repositorio() -> Repositorio:
 @st.cache_resource(show_spinner=False)
 def llm() -> LLMService:
     s = get_settings()
+    if s.offline:
+        return LLMService("", s.llm_model, client=OllamaCliente(s.ollama_url))
     return LLMService(s.groq_api_key, s.llm_model)
 
 
 @st.cache_resource(show_spinner=False)
-def stt() -> SpeechService:
+def stt() -> SpeechService | VozOffline:
     s = get_settings()
+    if s.offline:
+        return VozOffline(s.whisper_dir, s.vosk_dir)
     return SpeechService(s.groq_api_key, s.stt_model)
 
 
@@ -46,7 +53,11 @@ def embedder() -> GeminiEmbedder | None:
 @st.cache_resource(show_spinner=False, ttl=900)
 def indice_documentos() -> IndiceBusca:
     """Índice de busca em memória. É refeito após mudanças nos documentos ou a cada 15 min."""
-    return IndiceBusca(repositorio().listar_trechos(), embedder())
+    trechos = repositorio().listar_trechos()
+    if get_settings().offline:
+        videos = [v for m in MODULOS_VIDEO for v in repositorio().listar_videos(modulo=m) if v.status == STATUS_PUBLICADO]
+        trechos = [*trechos, *trechos_dos_videos(videos)]
+    return IndiceBusca(trechos, embedder())
 
 
 def invalidar_indice() -> None:

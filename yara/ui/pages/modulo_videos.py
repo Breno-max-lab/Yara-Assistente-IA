@@ -6,9 +6,11 @@ from dataclasses import dataclass
 
 import streamlit as st
 
+from yara.offline.respostas import decidir
 from yara.seguranca import esc, youtube_id
 from yara.services.llm import LLMError
 from yara.services.speech import TranscricaoError
+from yara.services.tts import formato_audio
 from yara.storage.models import STATUS_PUBLICADO, Video
 from yara.ui import contexto as ctx
 from yara.ui.componentes import cartao_video, pilulas
@@ -39,6 +41,14 @@ def limpar_cache_videos() -> None:
 
 
 def _responder_duvida(video: Video, pergunta: str) -> None:
+    modo = "geral"
+    if ctx.settings().offline:
+        modo = "offline"
+        decisao = decidir(pergunta, ctx.indice_documentos(), tema_saude=video.modulo == "saude")
+        if decisao.texto:
+            fontes = f"\n\n📚 Fonte: {decisao.fontes[0]}" if decisao.fontes else ""
+            st.session_state[f"duvida_{video.id}"] = {"pergunta": pergunta, "resposta": decisao.texto + fontes, "audio": None}
+            return
     contexto = (
         f"O usuário está estudando o vídeo educativo '{video.titulo}' (categoria: {video.categoria}). "
         f"Resumo: {video.descricao} Pontos principais: {', '.join(video.topicos_chave)}. "
@@ -46,7 +56,7 @@ def _responder_duvida(video: Video, pergunta: str) -> None:
     )
     try:
         with st.spinner("Yara está respondendo..."):
-            resposta = ctx.llm().gerar([{"role": "user", "content": pergunta}], contexto_extra=contexto)
+            resposta = ctx.llm().gerar([{"role": "user", "content": pergunta}], modo=modo, contexto_extra=contexto)
     except LLMError as erro:
         st.error(str(erro))
         return
@@ -54,7 +64,14 @@ def _responder_duvida(video: Video, pergunta: str) -> None:
 
 
 def _player(video: Video) -> None:
-    if youtube_id(video.video_url):
+    identificador = youtube_id(video.video_url)
+    if ctx.settings().offline and identificador:
+        arquivo = ctx.settings().videos_dir / f"{identificador}.mp4"
+        if arquivo.exists():
+            st.video(str(arquivo))
+        else:
+            st.info("Este vídeo precisa de internet. Aqui você pode ouvir o resumo e conversar com a Yara.", icon="📴")
+    elif identificador:
         st.video(video.video_url)
     else:
         st.markdown(
@@ -100,7 +117,7 @@ def _tutora(video: Video) -> None:
             st.markdown(f"**Você perguntou:** {esc(interacao['pergunta'])}")
             st.markdown(interacao["resposta"])
             if interacao["audio"]:
-                st.audio(interacao["audio"], format="audio/mp3", autoplay=True)
+                st.audio(interacao["audio"], format=formato_audio(interacao["audio"]), autoplay=True)
             elif st.button("🔊 Ouvir resposta", key=f"ouvir_duvida_{video.id}"):
                 interacao["audio"] = ctx.audio_fala(interacao["resposta"])
                 st.rerun()
@@ -145,7 +162,7 @@ def render(chave_modulo: str) -> None:
                 with st.spinner("Preparando a voz..."):
                     audio = ctx.audio_fala(f"{atual.titulo}. {atual.descricao}")
                 if audio:
-                    st.audio(audio, format="audio/mp3", autoplay=True)
+                    st.audio(audio, format=formato_audio(audio), autoplay=True)
                 else:
                     st.warning("A voz está indisponível no momento.")
         st.divider()

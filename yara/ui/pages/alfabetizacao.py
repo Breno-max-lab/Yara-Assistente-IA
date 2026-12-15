@@ -232,15 +232,16 @@ def _modo_compativel() -> None:
         (st.success if tipo == "ok" else st.info)(texto)
         audio = ctx.audio_fala(texto)
         if audio:
-            st.audio(audio, format="audio/mp3", autoplay=True)
+            st.audio(audio, format=tts.formato_audio(audio), autoplay=True)
     else:
         st.info(etapa.fala_inicial)
         audio = ctx.audio_fala(etapa.fala_inicial)
         if audio:
-            st.audio(audio, format="audio/mp3")
+            st.audio(audio, format=tts.formato_audio(audio))
 
     if not ctx.stt().disponivel:
-        st.warning("O modo compatível precisa da chave GROQ_API_KEY para entender a voz.")
+        st.warning("O modo compatível precisa da chave GROQ_API_KEY para entender a voz."
+                   if not ctx.settings().offline else "O reconhecimento de voz offline não está instalado neste aparelho.")
         return
 
     gravacao = st.audio_input(
@@ -259,7 +260,7 @@ def _modo_compativel() -> None:
         return
     try:
         with st.spinner("A professora está ouvindo..."):
-            fala = ctx.stt().transcrever(gravacao.getvalue(), dica=etapa.palavra_falada)
+            fala = ctx.stt().transcrever(gravacao.getvalue(), dica=etapa.palavra_falada, palavras=etapa.aceitas)
     except TranscricaoError as erro:
         st.warning(str(erro))
         return
@@ -282,6 +283,9 @@ def render() -> None:
     st.markdown("## 🗣️ Escolinha de Voz")
     st.caption("Trilha de alfabetização com figuras, letras e sons. Feita para quem ainda não sabe ler.")
 
+    if ctx.settings().offline:  # o microfone da escolinha usa a internet do navegador
+        _modo_compativel()
+        return
     compativel = st.toggle(
         "Modo compatível (qualquer navegador, inclusive Firefox e iPhone)",
         help="Grava sua voz e a Yara entende pelo servidor. Use se o microfone da escolinha não funcionar.",

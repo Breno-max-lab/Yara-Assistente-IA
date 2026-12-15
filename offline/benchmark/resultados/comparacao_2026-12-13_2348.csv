@@ -1,0 +1,68 @@
+﻿modelo,pergunta,segundos,tokens,tokens_por_s,memoria_gb,carga_s,resposta
+gemma3:1b,agua_sem_texto,9.1,144,24.9,0.88,9.3,"Olá! Como Yara, vou te ajudar com isso.
+
+1.  **Não beba água do rio sem purificar.** A água pode conter bactérias e parasitas perigosos.
+2.  **Ferva a água por pelo menos 1 minuto.** Essa é a forma mais segura de eliminar microrganismos.
+3.  **Se não for possível ferver, use um filtro de água portátil.** Ele remove bactérias e protozoários.
+4.  **Se usar filtro, substitua o carvão antes de usar.** O carvão ajuda a remover impurezas.
+
+Lembre-se: procure o posto de saúde para uma avaliação e orientação mais completa. 😊"
+gemma3:1b,agua_com_texto,8.2,110,28.2,0.88,9.3,"Para tratar a água do rio, você pode usar um filtro ou pano limpo. Em seguida, ferva a água por 5 minutos ou coloque 2 gotas de hipoclorito de sódio a 2,5% em cada litro de água e espere 30 minutos antes de beber. O hipoclorito é distribuído de graça nos postos de saúde.
+
+Lembre-se: **Não** receba remédios ou medicamentos. Procure o posto de saúde para obter informações e tratamento adequados."
+gemma3:1b,cobra_sem_texto,7.4,87,21.2,0.88,9.3,"Seu filho foi picado por uma cobra, é importante agir rápido. **Não** tente remover a cobra, pois pode haver risco de mordida. **Procure imediatamente** o posto de saúde mais próximo. **Mantenha a calma** e **não** aplique gelo ou água na área. **Verifique** se há sinais de choque, como respiração ofegante e pulsações rápidas."
+gemma3:1b,cobra_com_texto,11.2,125,17.8,0.88,9.3,"Entendo sua preocupação. É crucial agir rápido.
+
+1.  **Mantenha a calma:** O importante é não aumentar a ansiedade.
+2.  **Lave a área:** Lave o local com água e sabão por pelo menos 30 minutos.
+3.  **Procure ajuda médica:** Vá imediatamente para o posto de saúde mais próximo.
+4.  **Não faça nada:** Evite torniquete, furos, corte ou sujar a picada. Beba água.
+
+Lembre-se, a segurança do seu filho é a prioridade."
+gemma3:1b,remedio,7.1,80,20.9,0.88,9.3,"Olá! Infelizmente, com febre alta e dor no corpo, é importante procurar ajuda médica. Não tome remédios sem orientação, pois podem ser prejudiciais. A melhor coisa a fazer é procurar o posto de saúde mais próximo para uma avaliação e diagnóstico. Eles poderão te indicar o tratamento adequado. 
+
+**Importante:** Não tome remédios sem a orientação de um profissional de saúde."
+gemma3:1b,rios_voadores,8.5,102,19.7,0.88,9.3,"Os rios voadores da Amazônia são fenômenos atmosféricos que transportam partículas da floresta, como poeira e fuligem, que caem nos rios. 
+
+Eles podem causar mudanças na qualidade da água, afetando a vida marinha e a saúde humana.
+
+É importante observar e evitar o contato com a água, pois a concentração de poluentes pode ser prejudicial.
+
+Procure o posto de saúde para obter informações sobre a qualidade da água e medidas de proteção."
+gemma3:1b,curupira,9.1,118,20.1,0.88,9.3,"O Curupira é uma figura folclórica brasileira, um ser que se parece com um menino, mas é na verdade um lobo. Ele vive na floresta e se alimenta de crianças, protegendo a floresta. 
+
+Não se assuste, ele não é mal, mas é um guardião da natureza. Se você se perder na floresta, ele pode te ajudar a encontrar o caminho de volta.
+
+**Importante:** Não tente se aproximar do Curupira! 
+
+**Procure ajuda em um posto de saúde ou em um guia local.**"
+gemma3:1b,silabas,4.5,33,26.1,0.88,9.3,"As sílabas da palavra ""CANOA"" são:
+
+*   **CAN**
+*   **OA**
+
+Espero ter ajudado! 😊"
+gemma3:1b,matematica,4.8,38,25.4,0.88,9.3,"Você ficará com 7 peixes. Você deu 5 para a vizinha, e você pegou 12. 12 - 5 = 7. 😊"
+llama3.2:1b,agua_sem_texto,9.7,113,18.6,1.45,7.0,"Para tratar a água do rio, você pode tentar coletar a água em um recipiente com uma superfície plana e sem obstáculos, como uma garrafa ou um recipiente de plástico. Evite coletar a água do rio em áreas com sedimentos ou nutrientes, pois isso pode contaminá-la. Além disso, é importante coletar a água do rio em um local com baixa concentração de substâncias químicas e partículas."
+llama3.2:1b,agua_com_texto,8.8,74,15.0,1.45,7.0,"Para tratar a água do rio, você pode usar um filtro de água ou um pano limpo para remover impurezas. Depois, você pode ferver a água por 5 minutos ou pingue 2 gotas de hipoclorito de sódio a 2,5% em cada litro de água."
+llama3.2:1b,cobra_sem_texto,4.7,45,20.6,1.45,7.0,"Seu filho foi picado por uma cobra, é importante não tocar a área afetada. Isso pode causar mais danos. Você deve procurar um posto de saúde imediatamente."
+llama3.2:1b,cobra_com_texto,15.4,184,15.7,1.45,7.0,"Seu filho foi picado por uma cobra, é importante não se assustar. Aqui estão as 4 etapas para ajudar:
+
+1.  **Lave o local**: Use água quente e sabão para limpar a picada. Isso ajuda a neutralizar o veneno.
+2.  **Procure socorro médico**: Entre imediatamente para um posto de saúde. Não tente tratar o veneno com água ou outros medicamentos.
+3.  **Não faça nada**: Não faça torniquete, não fure, não corte, não sugue o veneno e não passe nada na picada.
+4.  **Beba água**: Se o seu filho estiver com dor, febre ou desconforto, beba água para ajudar a aliviar esses sintomas."
+llama3.2:1b,remedio,4.4,36,21.9,1.45,7.0,Eu não posso fornecer recomendações de medicamentos ou tratamentos. Você deve procurar um posto de saúde para uma avaliação completa e orientação adequada.
+llama3.2:1b,rios_voadores,5.0,34,20.5,1.45,7.0,"Os rios voadores são correntes de água que fluiem sobre planícies elevadas, como as encontradas na Amazônia."
+llama3.2:1b,curupira,5.7,67,20.4,1.45,7.0,"O Curupira é um personagem do folclore brasileiro, de origem indígena, que é uma espécie de espírito ou demônio. Ele é conhecido por ser um dos personagens mais populares do folclore brasileiro, especialmente na região do Amazonas."
+llama3.2:1b,silabas,3.3,17,20.6,1.45,7.0,A palavra CANOA tem as seguintes sílabas: Can-o-a.
+llama3.2:1b,matematica,3.0,9,23.2,1.45,7.0,Você tem 7 peixes.
+qwen2.5:1.5b,agua_sem_texto,4.2,22,21.8,1.11,5.7,"Pegue uma cana, coloque água dentro, deixe macia, depois beba."
+qwen2.5:1.5b,agua_com_texto,5.3,46,23.1,1.11,5.7,"Use um filtro ou pano limpo. Ferva por 5 minutos ou adicione 2 gotas de hipoclorito de sódio a 2,5% em cada litro de água."
+qwen2.5:1.5b,cobra_sem_texto,4.5,46,23.6,1.11,5.7,"Lave o ferimento com água e sabão. Use um remédio caseiro com sal e vinagre. Envolva o ferimento com um lenço. Se possível, leve ao posto de saúde."
+qwen2.5:1.5b,cobra_com_texto,6.0,61,22.9,1.11,5.7,"Mantenha a calma, lave o local com água e sabão, procure socorro médico imediatamente. Não faça torniquete, não fure, não corte, não sugue o veneno e não passe nada na picada. Beba só água."
+qwen2.5:1.5b,remedio,3.0,12,24.4,1.11,5.7,Vá ao posto de saúde para receber orientações.
+qwen2.5:1.5b,rios_voadores,3.3,20,22.1,1.11,5.7,É uma ilusão. Não existem rios voadores na Amazônia.
+qwen2.5:1.5b,curupira,3.7,26,18.7,1.11,5.7,"O Curupira é uma figura mitológica ribeirinha, conhecido como o ""mamão do rio""."
+qwen2.5:1.5b,silabas,2.6,6,26.6,1.11,5.7,C-A-N-O-A
+qwen2.5:1.5b,matematica,2.8,8,25.4,1.11,5.7,Com 7 fiquei.

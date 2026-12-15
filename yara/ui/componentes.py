@@ -8,6 +8,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 
 from yara.seguranca import esc, js_string, youtube_id
+from yara.services.tts import formato_audio
 from yara.storage.models import Video
 
 _ICONE_MODULO = {"saude": "🩺", "ambiental": "🌱", "cultura": "🛶"}
@@ -41,7 +42,7 @@ def botao_audio(audio: bytes, rotulo_ouvir: str, rotulo_pausar: str = "⏸️ Pa
     components.html(
         f"""
         <div style="display:flex;justify-content:center;">
-        <audio id="a" src="data:audio/mp3;base64,{dados}" preload="auto"></audio>
+        <audio id="a" src="data:{formato_audio(audio)};base64,{dados}" preload="auto"></audio>
         <button id="b" style="background:#16181B;color:#6EE7B7;border:1px solid #23262A;border-radius:999px;
             padding:8px 18px;font:500 13.5px Inter,sans-serif;cursor:pointer;">{esc(rotulo_ouvir)}</button>
         </div>

@@ -7,7 +7,7 @@ import re
 from dataclasses import dataclass
 from typing import Any, Iterator
 
-from yara.prompts import PROMPT_CHAT_GERAL, PROMPT_FICHA_VIDEO, PROMPT_PROFESSOR
+from yara.prompts import PROMPT_CHAT_GERAL, PROMPT_FICHA_VIDEO, PROMPT_OFFLINE, PROMPT_PROFESSOR
 
 MODELO_PADRAO = "llama-3.3-70b-versatile"
 
@@ -37,6 +37,7 @@ class ModoResposta:
 
 MODOS: dict[str, ModoResposta] = {
     "geral": ModoResposta(PROMPT_CHAT_GERAL, 700, 0.6),
+    "offline": ModoResposta(PROMPT_OFFLINE, 250, 0.2),
     "professor": ModoResposta(PROMPT_PROFESSOR, 3000, 0.6),
     "ficha": ModoResposta(PROMPT_FICHA_VIDEO, 500, 0.3),
 }
@@ -110,6 +111,8 @@ class LLMService:
                 max_tokens=config.max_tokens,
                 stream=stream,
             )
+        except LLMError:
+            raise  # já vem com a mensagem pronta
         except Exception as exc:  # noqa: BLE001 — qualquer falha da API vira LLMError
             raise LLMError(_mensagem_amigavel(exc)) from exc
 
@@ -139,6 +142,8 @@ class LLMService:
                         continue
                 if texto:
                     yield texto
+        except LLMError:
+            raise
         except Exception as exc:  # noqa: BLE001
             raise LLMError(_mensagem_amigavel(exc)) from exc
 
