@@ -15,6 +15,8 @@ Projeto de pesquisa do **PET-IEG / Laboratório de Modelagem Computacional, UFOP
 ## Destaques técnicos
 
 - **RAG híbrido:** busca por palavras (BM25, com tratamento de acentos e plurais) combinada com busca por significado (embeddings do Gemini); a resposta cita arquivo e página.
+- **Versão offline (`YARA_MODO=offline`):** o mesmo app roda sem internet, com Ollama (`qwen2.5:1.5b`), Whisper e Vosk no aparelho e voz Piper. Em saúde, a Yara só mostra respostas prontas ou trechos das cartilhas, porque nos testes os modelos pequenos inventaram orientações perigosas.
+- **Decisões baseadas em testes:** comparações de modelos e de reconhecimento de voz com gravações reais, em [`offline/benchmark`](offline/benchmark).
 - **Voz de ponta a ponta:** transcrição com Whisper e resposta em voz neural pt-BR.
 - **Duas formas de guardar dados com a mesma interface:** Supabase (PostgreSQL com RLS, chave secreta só no servidor) ou arquivos locais.
 - **Área do professor com login** pelo Supabase Auth, sem cadastro aberto.
@@ -113,6 +115,22 @@ O Supabase guarda vídeos, documentos e avaliações de forma permanente e de gr
 
 ---
 
+## 📴 Versão offline
+
+Com `YARA_MODO=offline`, a Yara funciona sem internet, com os motores rodando no próprio aparelho:
+
+| Função | Online | Offline |
+|---|---|---|
+| Responder | Groq | Ollama (`qwen2.5:1.5b`) |
+| Ouvir frases | Whisper | Whisper base, no aparelho |
+| Ouvir palavras soltas (alfabetização) | Whisper | Vosk, com a lista de palavras da lição |
+| Falar | Edge-TTS | Piper (`pt_BR-faber`) |
+| Guardar dados | Supabase | pasta `data/local` |
+
+Instalação, regras de segurança das respostas e limites atuais: [`offline/README.md`](offline/README.md).
+
+---
+
 ## 🧠 Busca nos documentos (RAG)
 
 Os documentos enviados pelo professor (PDF, TXT ou MD) são lidos **uma única vez**, no envio. O texto é
@@ -193,7 +211,9 @@ Para mudar a trilha de alfabetização, edite `data/seed/trilha_alfabetizacao.js
 
 ## 🗺️ Roadmap
 
-- [ ] Versão offline para comunidades sem internet (`YARA_MODO=offline`), em desenvolvimento no branch [`offline`](https://github.com/erik-breno/Yara-Assistente-IA/tree/offline)
+- [x] Versão offline para comunidades sem internet (`YARA_MODO=offline`)
+- [ ] Revisão das fichas de saúde por um profissional antes do uso nas comunidades
+- [ ] Testes no aparelho final (até agora, só em notebook)
 
 ## 📣 Publicações e apresentações
 
