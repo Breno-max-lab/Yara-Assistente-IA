@@ -5,6 +5,8 @@
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 
+🇺🇸 [Read in English](README.en.md)
+
 A Yara é uma assistente virtual por **voz e texto**, criada pelo **PET/UFOPA**
 para apoiar comunidades ribeirinhas, escolas e projetos de extensão da Amazônia.
 
